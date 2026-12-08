@@ -1,6 +1,6 @@
 // Warcraft III CustomKeys - DOTA hero ability hotkeys only
 // Reference: SparkNE/War3CustomKeys (DOTA 6.88 Alpha E section)
-// Hotkey values only. Researchhotkey is intentionally omitted to preserve the game's original skill-learning keys.
+// Hotkey and Researchhotkey are matched: the skill-learning key is the same as the skill-casting key.
 // Excluded sections: Chen (including Chen's controlled creeps), Invoker, Tinker, neutral creeps.
 // Only hero-section ability Rawcodes are included; non-hero commands/items/buildings are not changed.
 // Note: verify this candidate in your exact map before relying on it. Back up any existing CustomKeys.txt first.
@@ -8,2350 +8,2965 @@
 // 冰女
 [a1e9]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Crystal Nova - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Crystal Nova - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Crystal Nova - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Crystal Nova - [|cffffcc00Level 4|r]
 
 [a04c]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Frostbite - [|cffffcc00Level 1|r],(|cffffcc00W|r) Frostbite - [|cffffcc00Level 2|r],(|cffffcc00W|r) Frostbite - [|cffffcc00Level 3|r],(|cffffcc00W|r) Frostbite - [|cffffcc00Level 4|r]
 
 [a03r]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Freezing Field - [|cffffcc00Level 1|r],(|cffffcc00R|r) Freezing Field - [|cffffcc00Level 2|r],(|cffffcc00R|r) Freezing Field - [|cffffcc00Level 3|r]
 
 [a0av]
 Hotkey=R
+Researchhotkey=R
 
 // 小鹿
 [a0dx]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Enchant - [|cffffcc00Level 1|r],(|cffffcc00W|r) Enchant - [|cffffcc00Level 2|r],(|cffffcc00W|r) Enchant - [|cffffcc00Level 3|r]
 
 [a01b]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Nature's Attendants - [|cffffcc00Level 1|r],(|cffffcc00E|r) Nature's Attendants - [|cffffcc00Level 2|r],(|cffffcc00E|r) Nature's Attendants - [|cffffcc00Level 3|r],(|cffffcc00E|r) Nature's Attendants - [|cffffcc00Level 4|r]
 
 [a0dy]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Impetus - [|cffffcc00Level 1|r],(|cffffcc00R|r) Impetus - [|cffffcc00Level 2|r],(|cffffcc00R|r) Impetus - [|cffffcc00Level 3|r]
 
 [a1wb]
 Hotkey=R
+Researchhotkey=R
 
 // 帕克
 [a0s9]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Illusory Orb - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Illusory Orb - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Illusory Orb - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Illusory Orb - [|cffffcc00Level 4|r]
 
 [a0sc]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Wanning Rift - [|cffffcc00Level 1|r],(|cffffcc00W|r) Wanning Rift - [|cffffcc00Level 2|r],(|cffffcc00W|r) Wanning Rift - [|cffffcc00Level 3|r],(|cffffcc00W|r) Wanning Rift - [|cffffcc00Level 4|r]
 
 [a0sb]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Phase Shift - [|cffffcc00Level 1|r],(|cffffcc00E|r) Phase Shift - [|cffffcc00Level 2|r],(|cffffcc00E|r) Phase Shift - [|cffffcc00Level 3|r]
 
 [a0s8]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Dream Coil - [|cffffcc00Level 1|r],(|cffffcc00R|r) Dream Coil - [|cffffcc00Level 2|r],(|cffffcc00R|r) Dream Coil - [|cffffcc00Level 3|r],(|cffffcc00R|r) Dream Coil - [|cffffcc00Level 4|r]
 
 [a1qp]
 Hotkey=R
+Researchhotkey=R
 
 [a0sa]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Ethereal Jaunt - [|cffffcc00Level 1|r],(|cffffcc00D|r) Ethereal Jaunt - [|cffffcc00Level 2|r],(|cffffcc00D|r) Ethereal Jaunt - [|cffffcc00Level 3|r],(|cffffcc00D|r) Ethereal Jaunt - [|cffffcc00Level 4|r]
 
 // 光法
 [a085]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Illuminate - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Illuminate - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Illuminate - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Illuminate - [|cffffcc00Level 4|r]
 
 [a121]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Discharge Illuminate
 
 [a10x]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Mana Leak - [|cffffcc00Level 1|r],(|cffffcc00W|r) Mana Leak - [|cffffcc00Level 2|r],(|cffffcc00W|r) Mana Leak - [|cffffcc00Level 3|r],(|cffffcc00W|r) Mana Leak - [|cffffcc00Level 4|r]
 
 [a11x]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Blinding Light
 
 [a11v]
 Hotkey=E
+Researchhotkey=E
 
 [a11w]
 Hotkey=E
+Researchhotkey=E
 
 [a10u]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Recall
 
 [a11y]
 Hotkey=D
+Researchhotkey=D
 
 [a11z]
 Hotkey=D
+Researchhotkey=D
 
 [a112]
 Hotkey=F
+Researchhotkey=F
 Tip=(|cffffcc00F|r) Chakra Magic - [|cffffcc00Level 1|r],(|cffffcc00F|r) Chakra Magic - [|cffffcc00Level 2|r],(|cffffcc00F|r) Chakra Magic - [|cffffcc00Level 3|r],(|cffffcc00F|r) Chakra Magic - [|cffffcc00Level 4|r]
 
 [a11t]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Spirit Form - [|cffffcc00Level 1|r],(|cffffcc00R|r) Spirit Form - [|cffffcc00Level 2|r],(|cffffcc00R|r) Spirit Form - [|cffffcc00Level 3|r]
 
 [a2xq]
 Hotkey=R
+Researchhotkey=R
 
 [a2km]
 Hotkey=R
+Researchhotkey=R
 
 // 宙斯
 [a020]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Arc Lightning - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Arc Lightning - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Arc Lightning - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Arc Lightning - [|cffffcc00Level 4|r]
 
 [a0jc]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Lightning Bolt - [|cffffcc00Level 1|r],(|cffffcc00W|r) Lightning Bolt - [|cffffcc00Level 2|r],(|cffffcc00W|r) Lightning Bolt - [|cffffcc00Level 3|r],(|cffffcc00W|r) Lightning Bolt - [|cffffcc00Level 4|r]
 
 [a2qb]
 Hotkey=W
+Researchhotkey=W
 
 [a2wq]
 Hotkey=W
+Researchhotkey=W
 
 [a29g]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Thundergod's Wrath - [|cffffcc00Level 1|r],(|cffffcc00R|r) Thundergod's Wrath - [|cffffcc00Level 2|r],(|cffffcc00R|r) Thundergod's Wrath - [|cffffcc00Level 3|r]
 
 [a29h]
 Hotkey=R
+Researchhotkey=R
 
 // 先知
 [a21e]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Sprout - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Sprout - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Sprout - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Sprout - [|cffffcc00Level 4|r]
 
 [a01o]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Teleportation - [|cffffcc00Level 1|r],(|cffffcc00E|r) Teleportation - [|cffffcc00Level 2|r],(|cffffcc00E|r) Teleportation - [|cffffcc00Level 3|r],(|cffffcc00E|r) Teleportation - [|cffffcc00Level 4|r]
 
 [a1w8]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Wrath of Nature - [|cffffcc00Level 1|r],(|cffffcc00R|r) Wrath of Nature - [|cffffcc00Level 2|r],(|cffffcc00R|r) Wrath of Nature - [|cffffcc00Level 3|r]
 
 [a1w9]
 Hotkey=R
+Researchhotkey=R
 
 // 沉默
 [a14l]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Curse of the Silent - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Curse of the Silent - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Curse of the Silent - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Curse of the Silent - [|cffffcc00Level 4|r]
 
 [a0lz]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Glaives of Wisdom - [|cffffcc00Level 1|r],(|cffffcc00W|r) Glaives of Wisdom - [|cffffcc00Level 2|r],(|cffffcc00W|r) Glaives of Wisdom - [|cffffcc00Level 3|r]
 
 [a2nt]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Last Word - [|cffffcc00Level 1|r],(|cffffcc00E|r) Last Word - [|cffffcc00Level 2|r],(|cffffcc00E|r) Last Word - [|cffffcc00Level 3|r],(|cffffcc00E|r) Last Word - [|cffffcc00Level 4|r]
 
 [a0l3]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Global Silence - [|cffffcc00Level 1|r],(|cffffcc00R|r) Global Silence - [|cffffcc00Level 2|r],(|cffffcc00R|r) Global Silence - [|cffffcc00Level 3|r]
 
 [a2qc]
 Hotkey=R
+Researchhotkey=R
 
 [a2su]
 Hotkey=R
+Researchhotkey=R
 
 // 莉娜
 [a01f]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Dragon Slave - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Dragon Slave - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Dragon Slave - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Dragon Slave - [|cffffcc00Level 4|r]
 
 [a027]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Light Strike Array - [|cffffcc00Level 1|r],(|cffffcc00W|r) Light Strike Array - [|cffffcc00Level 2|r],(|cffffcc00W|r) Light Strike Array - [|cffffcc00Level 3|r],(|cffffcc00W|r) Light Strike Array - [|cffffcc00Level 4|r]
 
 [a01p]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Laguna Blade - [|cffffcc00Level 1|r],(|cffffcc00R|r) Laguna Blade - [|cffffcc00Level 2|r],(|cffffcc00R|r) Laguna Blade - [|cffffcc00Level 3|r]
 
 [a09z]
 Hotkey=R
+Researchhotkey=R
 
 // 蓝猫
 [a14p]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Static Remnant - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Static Remnant - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Static Remnant - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Static Remnant - [|cffffcc00Level 4|r]
 
 [a14r]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Electric Vortex - [|cffffcc00Level 1|r],(|cffffcc00W|r) Electric Vortex - [|cffffcc00Level 2|r],(|cffffcc00W|r) Electric Vortex - [|cffffcc00Level 3|r],(|cffffcc00W|r) Electric Vortex - [|cffffcc00Level 4|r]
 
 [a33a]
 Hotkey=W
+Researchhotkey=W
 
 [a14o]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Ball Lightning - [|cffffcc00Level 1|r],(|cffffcc00R|r) Ball Lightning - [|cffffcc00Level 2|r],(|cffffcc00R|r) Ball Lightning - [|cffffcc00Level 3|r]
 
 // 风行
 [a12j]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Shackleshot - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Shackleshot - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Shackleshot - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Shackleshot - [|cffffcc00Level 4|r]
 
 [a12k]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Powershot - [|cffffcc00Level 1|r],(|cffffcc00W|r) Powershot - [|cffffcc00Level 2|r],(|cffffcc00W|r) Powershot - [|cffffcc00Level 3|r],(|cffffcc00W|r) Powershot - [|cffffcc00Level 4|r]
 
 [a14i]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Windrunner - [|cffffcc00Level 1|r],(|cffffcc00E|r) Windrunner - [|cffffcc00Level 2|r],(|cffffcc00E|r) Windrunner - [|cffffcc00Level 3|r],(|cffffcc00E|r) Windrunner - [|cffffcc00Level 4|r]
 
 [a12p]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Focus Fire - [|cffffcc00Level 1|r],(|cffffcc00R|r) Focus Fire - [|cffffcc00Level 2|r],(|cffffcc00R|r) Focus Fire - [|cffffcc00Level 3|r]
 
 [a1d6]
 Hotkey=R
+Researchhotkey=R
 
 // 萨尔
 [a1tv]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Thunder Strike - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Thunder Strike - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Thunder Strike - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Thunder Strike - [|cffffcc00Level 4|r]
 
 [a1sw]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Glimpse - [|cffffcc00Level 1|r],(|cffffcc00W|r) Glimpse - [|cffffcc00Level 2|r],(|cffffcc00W|r) Glimpse - [|cffffcc00Level 3|r],(|cffffcc00W|r) Glimpse - [|cffffcc00Level 4|r]
 
 [a1su]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Kinetic Field - [|cffffcc00Level 1|r],(|cffffcc00E|r) Kinetic Field - [|cffffcc00Level 2|r],(|cffffcc00E|r) Kinetic Field - [|cffffcc00Level 3|r],(|cffffcc00E|r) Kinetic Field - [|cffffcc00Level 4|r]
 
 [a1u6]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Static Storm - [|cffffcc00Level 1|r],(|cffffcc00D|r) Static Storm - [|cffffcc00Level 2|r],(|cffffcc00D|r) Static Storm - [|cffffcc00Level 3|r]
 
 [a2uo]
 Hotkey=D
+Researchhotkey=D
 
 // 拉比克
 [a27f]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Telekinesis - [|cffffcc00Level 1|r],(|cffffcc00D|r) Telekinesis - [|cffffcc00Level 2|r],(|cffffcc00D|r) Telekinesis - [|cffffcc00Level 3|r],(|cffffcc00D|r) Telekinesis - [|cffffcc00Level 4|r]
 
 [a27x]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Telekinesis Land - [|cffffcc00Level 1|r],(|cffffcc00D|r) Telekinesis Land - [|cffffcc00Level 2|r],(|cffffcc00D|r) Telekinesis Land - [|cffffcc00Level 3|r],(|cffffcc00D|r) Telekinesis Land - [|cffffcc00Level 4|r]
 
 [a27g]
 Hotkey=F
+Researchhotkey=F
 Tip=(|cffffcc00F|r) Fade Bolt - [|cffffcc00Level 1|r],(|cffffcc00F|r) Fade Bolt - [|cffffcc00Level 2|r],(|cffffcc00F|r) Fade Bolt - [|cffffcc00Level 3|r],(|cffffcc00F|r) Fade Bolt - [|cffffcc00Level 4|r]
 
 [a27h]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Spell Steal - [|cffffcc00Level 1|r],(|cffffcc00R|r) Spell Steal - [|cffffcc00Level 2|r],(|cffffcc00R|r) Spell Steal - [|cffffcc00Level 3|r]
 
 [a2tz]
 Hotkey=R
+Researchhotkey=R
 
 [a2v9]
 Hotkey=R
+Researchhotkey=R
 
 // 蝙蝠
 [a1el]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Sticky Napalm - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Sticky Napalm - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Sticky Napalm - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Sticky Napalm - [|cffffcc00Level 4|r]
 
 [a19v]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Flamebreak - [|cffffcc00Level 1|r],(|cffffcc00W|r) Flamebreak - [|cffffcc00Level 2|r],(|cffffcc00W|r) Flamebreak - [|cffffcc00Level 3|r],(|cffffcc00W|r) Flamebreak - [|cffffcc00Level 4|r]
 
 [a19z]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Firefly - [|cffffcc00Level 1|r],(|cffffcc00E|r) Firefly - [|cffffcc00Level 2|r],(|cffffcc00E|r) Firefly - [|cffffcc00Level 3|r],(|cffffcc00E|r) Firefly - [|cffffcc00Level 4|r]
 
 [a19o]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Flaming Lasso - [|cffffcc00Level 1|r],(|cffffcc00R|r) Flaming Lasso - [|cffffcc00Level 2|r],(|cffffcc00R|r) Flaming Lasso - [|cffffcc00Level 3|r]
 
 [a1mv]
 Hotkey=R
+Researchhotkey=R
 
 // 炸弹人
 [a05j]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Land Mines - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Land Mines - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Land Mines - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Land Mines - [|cffffcc00Level 4|r]
 
 [a06h]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Stasis Trap - [|cffffcc00Level 1|r],(|cffffcc00W|r) Stasis Trap - [|cffffcc00Level 2|r],(|cffffcc00W|r) Stasis Trap - [|cffffcc00Level 3|r],(|cffffcc00W|r) Stasis Trap - [|cffffcc00Level 4|r]
 
 [a06b]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Suicide Squad,(|cffffcc00E|r) Attack! - [|cffffcc00Level 1|r],(|cffffcc00E|r) Suicide Squad,(|cffffcc00E|r) Attack! - [|cffffcc00Level 2|r],(|cffffcc00E|r) Suicide Squad,(|cffffcc00E|r) Attack! - [|cffffcc00Level 3|r]
 
 [a0ak]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Remote Mines - [|cffffcc00Level 1|r],(|cffffcc00R|r) Remote Mines - [|cffffcc00Level 2|r],(|cffffcc00R|r) Remote Mines - [|cffffcc00Level 3|r]
 
 [a1fy]
 Hotkey=R
+Researchhotkey=R
 
 [a1wf]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Focused Detonate
 
 [a02t]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Detonate
 
 [a0am]
 Hotkey=D
+Researchhotkey=D
 
 [a0a3]
 Hotkey=D
+Researchhotkey=D
 
 [a0a4]
 Hotkey=D
+Researchhotkey=D
 
 [a1fz]
 Hotkey=D
+Researchhotkey=D
 
 // 死灵龙
 [a08x]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Grave Chill - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Grave Chill - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Grave Chill - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Grave Chill - [|cffffcc00Level 4|r]
 
 [a1na]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Soul Assumption - [|cffffcc00Level 1|r],(|cffffcc00W|r) Soul Assumption - [|cffffcc00Level 2|r],(|cffffcc00W|r) Soul Assumption - [|cffffcc00Level 3|r],(|cffffcc00W|r) Soul Assumption - [|cffffcc00Level 4|r]
 
 [a1ne]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Summon Familiars - [|cffffcc00Level 1|r],(|cffffcc00R|r) Summon Familiars - [|cffffcc00Level 2|r],(|cffffcc00R|r) Summon Familiars - [|cffffcc00Level 3|r]
 
 [a2ig]
 Hotkey=R
+Researchhotkey=R
 
 [a2iz]
 Hotkey=R
+Researchhotkey=R
 
 [a2j0]
 Hotkey=R
+Researchhotkey=R
 
 [a2j1]
 Hotkey=R
+Researchhotkey=R
 
 [a1nb]
 Hotkey=R
+Researchhotkey=R
 
 [a1nc]
 Hotkey=R
+Researchhotkey=R
 
 [a1nd]
 Hotkey=R
+Researchhotkey=R
 
 [a1nl]
 Hotkey=R
+Researchhotkey=R
 
 [a1nm]
 Hotkey=R
+Researchhotkey=R
 
 [a1nn]
 Hotkey=R
+Researchhotkey=R
 
 // 蓝胖
 [a04w]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Fireblast - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Fireblast - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Fireblast - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Fireblast - [|cffffcc00Level 4|r]
 
 [a011]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Ignite - [|cffffcc00Level 1|r],(|cffffcc00W|r) Ignite - [|cffffcc00Level 2|r],(|cffffcc00W|r) Ignite - [|cffffcc00Level 3|r],(|cffffcc00W|r) Ignite - [|cffffcc00Level 4|r]
 
 [a083]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Bloodlust - [|cffffcc00Level 1|r],(|cffffcc00E|r) Bloodlust - [|cffffcc00Level 2|r],(|cffffcc00E|r) Bloodlust - [|cffffcc00Level 3|r]
 
 [a089]
 Hotkey=Q
+Researchhotkey=Q
 
 [a007]
 Hotkey=W
+Researchhotkey=W
 
 [a08f]
 Hotkey=E
+Researchhotkey=E
 
 [a08a]
 Hotkey=Q
+Researchhotkey=Q
 
 [a01t]
 Hotkey=W
+Researchhotkey=W
 
 [a08g]
 Hotkey=E
+Researchhotkey=E
 
 [a08d]
 Hotkey=Q
+Researchhotkey=Q
 
 [a00f]
 Hotkey=W
+Researchhotkey=W
 
 [a08i]
 Hotkey=E
+Researchhotkey=E
 
 [a2kq]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Unrefined Fireblast - [|cffffcc00Level 1|r],(|cffffcc00D|r) Unrefined Fireblast - [|cffffcc00Level 2|r],(|cffffcc00D|r) Unrefined Fireblast - [|cffffcc00Level 3|r],(|cffffcc00D|r) Unrefined Fireblast - [|cffffcc00Level 4|r]
 
 // 暗牧
 [a0nq]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Poison Touch - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Poison Touch - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Poison Touch - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Poison Touch - [|cffffcc00Level 4|r]
 
 [a2x6]
 Hotkey=Q
+Researchhotkey=Q
 
 [a10l]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Shallow Grave - [|cffffcc00Level 1|r],(|cffffcc00W|r) Shallow Grave - [|cffffcc00Level 2|r],(|cffffcc00W|r) Shallow Grave - [|cffffcc00Level 3|r],(|cffffcc00W|r) Shallow Grave - [|cffffcc00Level 4|r]
 
 [a0or]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Shadow Wave - [|cffffcc00Level 1|r],(|cffffcc00E|r) Shadow Wave - [|cffffcc00Level 2|r],(|cffffcc00E|r) Shadow Wave - [|cffffcc00Level 3|r],(|cffffcc00E|r) Shadow Wave - [|cffffcc00Level 4|r]
 
 [a10q]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Weave - [|cffffcc00Level 1|r],(|cffffcc00R|r) Weave - [|cffffcc00Level 2|r],(|cffffcc00R|r) Weave - [|cffffcc00Level 3|r]
 
 [a1db]
 Hotkey=R
+Researchhotkey=R
 
 // 小Y
 [a010]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Forked Lightning - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Forked Lightning - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Forked Lightning - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Forked Lightning - [|cffffcc00Level 4|r]
 
 [a0rx]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Voodoo - [|cffffcc00Level 1|r],(|cffffcc00W|r) Voodoo - [|cffffcc00Level 2|r],(|cffffcc00W|r) Voodoo - [|cffffcc00Level 3|r],(|cffffcc00W|r) Voodoo - [|cffffcc00Level 4|r]
 
 [a00p]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Shackles - [|cffffcc00Level 1|r],(|cffffcc00E|r) Shackles - [|cffffcc00Level 2|r],(|cffffcc00E|r) Shackles - [|cffffcc00Level 3|r],(|cffffcc00E|r) Shackles - [|cffffcc00Level 4|r]
 
 [a00h]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Mass Serpent Ward - [|cffffcc00Level 1|r],(|cffffcc00R|r) Mass Serpent Ward - [|cffffcc00Level 2|r],(|cffffcc00R|r) Mass Serpent Ward - [|cffffcc00Level 3|r]
 
 [a0a1]
 Hotkey=R
+Researchhotkey=R
 
 // 老鹿
 [a06w]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Split Earth - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Split Earth - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Split Earth - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Split Earth - [|cffffcc00Level 4|r]
 
 [a035]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Diabolic Edict - [|cffffcc00Level 1|r],(|cffffcc00W|r) Diabolic Edict - [|cffffcc00Level 2|r],(|cffffcc00W|r) Diabolic Edict - [|cffffcc00Level 3|r],(|cffffcc00W|r) Diabolic Edict - [|cffffcc00Level 4|r]
 
 [a20t]
 Hotkey=W
+Researchhotkey=W
 
 [a06v]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Lightning Storm - [|cffffcc00Level 1|r],(|cffffcc00E|r) Lightning Storm - [|cffffcc00Level 2|r],(|cffffcc00E|r) Lightning Storm - [|cffffcc00Level 3|r],(|cffffcc00E|r) Lightning Storm - [|cffffcc00Level 4|r]
 
 [a21f]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Activate Pulse Nova - [|cffffcc00Level 1|r],(|cffffcc00R|r) Activate Pulse Nova - [|cffffcc00Level 2|r],(|cffffcc00R|r) Activate Pulse Nova - [|cffffcc00Level 3|r]
 
 [a21h]
 Hotkey=R
+Researchhotkey=R
 
 [a21g]
 Hotkey=R
+Researchhotkey=R
 
 // 双头龙
 [a0o7]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Dual Breath - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Dual Breath - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Dual Breath - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Dual Breath - [|cffffcc00Level 4|r]
 
 [a0o6]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Ice Path - [|cffffcc00Level 1|r],(|cffffcc00W|r) Ice Path - [|cffffcc00Level 2|r],(|cffffcc00W|r) Ice Path - [|cffffcc00Level 3|r],(|cffffcc00W|r) Ice Path - [|cffffcc00Level 4|r]
 
 [a0o8]
 Hotkey=E
+Researchhotkey=E
 Tip=Auto Fire - [|cffffcc00Level 1|r],Auto Fire - [|cffffcc00Level 2|r],Auto Fire - [|cffffcc00Level 3|r],Auto Fire - [|cffffcc00Level 4|r]
 
 [a2xo]
 Hotkey=E
+Researchhotkey=E
 
 [a2vo]
 Hotkey=E
+Researchhotkey=E
 
 [a2um]
 Hotkey=E
+Researchhotkey=E
 
 [a0o5]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Macropyre - [|cffffcc00Level 1|r],(|cffffcc00R|r) Macropyre - [|cffffcc00Level 2|r],(|cffffcc00R|r) Macropyre - [|cffffcc00Level 3|r]
 
 [a1b1]
 Hotkey=R
+Researchhotkey=R
 
 // 天怒
 [a2be]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Arcane Bolt - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Arcane Bolt - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Arcane Bolt - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Arcane Bolt - [|cffffcc00Level 4|r]
 
 [a2it]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Concussive Shot - [|cffffcc00Level 1|r],(|cffffcc00W|r) Concussive Shot - [|cffffcc00Level 2|r],(|cffffcc00W|r) Concussive Shot - [|cffffcc00Level 3|r],(|cffffcc00W|r) Concussive Shot - [|cffffcc00Level 4|r]
 
 [a2hn]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Ancient Seal - [|cffffcc00Level 1|r],(|cffffcc00E|r) Ancient Seal - [|cffffcc00Level 2|r],(|cffffcc00E|r) Ancient Seal - [|cffffcc00Level 3|r],(|cffffcc00E|r) Ancient Seal - [|cffffcc00Level 4|r]
 
 [a2bg]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Mystic Flare - [|cffffcc00Level 1|r],(|cffffcc00R|r) Mystic Flare - [|cffffcc00Level 2|r],(|cffffcc00R|r) Mystic Flare - [|cffffcc00Level 3|r]
 
 [a2sa]
 Hotkey=R
+Researchhotkey=R
 
 [a2tu]
 Hotkey=R
+Researchhotkey=R
 
 // 巫医
 [a0nm]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Paralyzing Cask - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Paralyzing Cask - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Paralyzing Cask - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Paralyzing Cask - [|cffffcc00Level 4|r]
 
 [a0ne]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Voodoo Restoration - [|cffffcc00Level 1|r],(|cffffcc00W|r) Voodoo Restoration - [|cffffcc00Level 2|r],(|cffffcc00W|r) Voodoo Restoration - [|cffffcc00Level 3|r],(|cffffcc00W|r) ,(|cffffcc00W|r) Voodoo Restoration - [|cffffcc00Level 4|r]
 
 [a0no]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Maledict - [|cffffcc00Level 1|r],(|cffffcc00E|r) Maledict - [|cffffcc00Level 2|r],(|cffffcc00E|r) Maledict - [|cffffcc00Level 3|r],(|cffffcc00E|r) Maledict - [|cffffcc00Level 4|r]
 
 [a0nt]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Death Ward - [|cffffcc00Level 1|r],(|cffffcc00R|r) Death Ward - [|cffffcc00Level 2|r],(|cffffcc00R|r) Death Ward - [|cffffcc00Level 3|r]
 
 [a0nx]
 Hotkey=R
+Researchhotkey=R
 
 // 冰魂
 [a1mg]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Cold Feet - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Cold Feet - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Cold Feet - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Cold Feet - [|cffffcc00Level 4|r]
 
 [a1hs]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Ice Vortex - [|cffffcc00Level 1|r],(|cffffcc00W|r) Ice Vortex - [|cffffcc00Level 2|r],(|cffffcc00W|r) Ice Vortex - [|cffffcc00Level 3|r],(|cffffcc00W|r) Ice Vortex - [|cffffcc00Level 4|r]
 
 [a1hq]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Chilling Touch - [|cffffcc00Level 1|r],(|cffffcc00E|r) Chilling Touch - [|cffffcc00Level 2|r],(|cffffcc00E|r) Chilling Touch - [|cffffcc00Level 3|r],(|cffffcc00E|r) Chilling Touch - [|cffffcc00Level 4|r]
 
 [a1mi]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Ice Blast - [|cffffcc00Level 1|r],(|cffffcc00R|r) Ice Blast - [|cffffcc00Level 2|r],(|cffffcc00R|r) Ice Blast - [|cffffcc00Level 3|r]
 
 [a2qe]
 Hotkey=R
+Researchhotkey=R
 
 [a2se]
 Hotkey=R
+Researchhotkey=R
 
 [a1mn]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Ice Blast - activate
 
 // 冰龙
 [a2ne]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Arctic Burn - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Arctic Burn - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Arctic Burn - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Arctic Burn - [|cffffcc00Level 4|r]
 
 [a2la]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Splinter Blast - [|cffffcc00Level 1|r],(|cffffcc00W|r) Splinter Blast - [|cffffcc00Level 2|r],(|cffffcc00W|r) Splinter Blast - [|cffffcc00Level 3|r],(|cffffcc00W|r) Splinter Blast - [|cffffcc00Level 4|r]
 
 [a2lb]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Cold Embrace - [|cffffcc00Level 1|r],(|cffffcc00E|r) Cold Embrace - [|cffffcc00Level 2|r],(|cffffcc00E|r) Cold Embrace - [|cffffcc00Level 3|r],(|cffffcc00E|r) Cold Embrace - [|cffffcc00Level 4|r]
 
 [a0z0]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Winter's Curse - [|cffffcc00Level 1|r],(|cffffcc00R|r) Winter's Curse - [|cffffcc00Level 2|r],(|cffffcc00R|r) Winter's Curse - [|cffffcc00Level 3|r]
 
 // 梦魔
 [a2oi]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Enfeeble - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Enfeeble - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Enfeeble - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Enfeeble - [|cffffcc00Level 4|r]
 
 [a0gk]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Brain Sap - [|cffffcc00Level 1|r],(|cffffcc00W|r) Brain Sap - [|cffffcc00Level 2|r],(|cffffcc00W|r) Brain Sap - [|cffffcc00Level 3|r],(|cffffcc00W|r) Brain Sap - [|cffffcc00Level 4|r]
 
 [a04y]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Nightmare - [|cffffcc00Level 1|r],(|cffffcc00E|r) Nightmare - [|cffffcc00Level 2|r],(|cffffcc00E|r) Nightmare - [|cffffcc00Level 3|r],(|cffffcc00E|r) Nightmare - [|cffffcc00Level 4|r]
 
 [a2o9]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Nightmare End
 
 [a02q]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Fiend's Grip - [|cffffcc00Level 1|r],(|cffffcc00R|r) Fiend's Grip - [|cffffcc00Level 2|r],(|cffffcc00R|r) Fiend's Grip - [|cffffcc00Level 3|r]
 
 [a1d9]
 Hotkey=R
+Researchhotkey=R
 
 // 兔子
 [a0qe]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Vacuum - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Vacuum - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Vacuum - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Vacuum - [|cffffcc00Level 4|r]
 
 [a0qg]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Ion Shell - [|cffffcc00Level 1|r],(|cffffcc00W|r) Ion Shell - [|cffffcc00Level 2|r],(|cffffcc00W|r) Ion Shell - [|cffffcc00Level 3|r],(|cffffcc00W|r) Ion Shell - [|cffffcc00Level 4|r]
 
 [a0r7]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Surge - [|cffffcc00Level 1|r],(|cffffcc00E|r) Surge - [|cffffcc00Level 2|r],(|cffffcc00E|r) Surge - [|cffffcc00Level 3|r],(|cffffcc00E|r) Surge - [|cffffcc00Level 4|r]
 
 [a0qk]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Wall of Replica - [|cffffcc00Level 1|r],(|cffffcc00R|r) Wall of Replica - [|cffffcc00Level 2|r],(|cffffcc00R|r) Wall of Replica - [|cffffcc00Level 3|r]
 
 [a21q]
 Hotkey=R
+Researchhotkey=R
 
 // DP
 [a02m]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Carrion Swarm - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Carrion Swarm - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Carrion Swarm - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Carrion Swarm - [|cffffcc00Level 4|r]
 
 [a06n]
 Hotkey=Q
+Researchhotkey=Q
 
 [a072]
 Hotkey=Q
+Researchhotkey=Q
 
 [a074]
 Hotkey=Q
+Researchhotkey=Q
 
 [a078]
 Hotkey=Q
+Researchhotkey=Q
 
 [a0p6]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Silence - [|cffffcc00Level 1|r],(|cffffcc00W|r) Silence - [|cffffcc00Level 2|r],(|cffffcc00W|r) Silence - [|cffffcc00Level 3|r],(|cffffcc00W|r) Silence - [|cffffcc00Level 4|r]
 
 [a07h]
 Hotkey=W
+Researchhotkey=W
 
 [a07i]
 Hotkey=W
+Researchhotkey=W
 
 [a07j]
 Hotkey=W
+Researchhotkey=W
 
 [a07m]
 Hotkey=W
+Researchhotkey=W
 
 [a073]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Exorcism - [|cffffcc00Level 1|r],(|cffffcc00R|r) Exorcism - [|cffffcc00Level 2|r],(|cffffcc00R|r) Exorcism - [|cffffcc00Level 3|r]
 
 [a03j]
 Hotkey=R
+Researchhotkey=R
 
 [a04j]
 Hotkey=R
+Researchhotkey=R
 
 [a04m]
 Hotkey=R
+Researchhotkey=R
 
 [a04n]
 Hotkey=R
+Researchhotkey=R
 
 // 莱恩
 [a0x5]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Impale - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Impale - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Impale - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Impale - [|cffffcc00Level 4|r]
 
 [a0mn]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Voodoo - [|cffffcc00Level 1|r],(|cffffcc00W|r) Voodoo - [|cffffcc00Level 2|r],(|cffffcc00W|r) Voodoo - [|cffffcc00Level 3|r],(|cffffcc00W|r) Voodoo - [|cffffcc00Level 4|r]
 
 [a02n]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Mana Drain - [|cffffcc00Level 1|r],(|cffffcc00E|r) Mana Drain - [|cffffcc00Level 2|r],(|cffffcc00E|r) Mana Drain - [|cffffcc00Level 3|r],(|cffffcc00E|r) Mana Drain - [|cffffcc00Level 4|r]
 
 [a095]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Finger of Death - [|cffffcc00Level 1|r],(|cffffcc00R|r) Finger of Death - [|cffffcc00Level 2|r],(|cffffcc00R|r) Finger of Death - [|cffffcc00Level 3|r]
 
 [a09w]
 Hotkey=R
+Researchhotkey=R
 
 // 谜团
 [a0i7]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Malefice - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Malefice - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Malefice - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Malefice - [|cffffcc00Level 4|r]
 
 [a180]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Demonic Conversion - [|cffffcc00Level 1|r],(|cffffcc00W|r) Demonic Conversion - [|cffffcc00Level 2|r],(|cffffcc00W|r) Demonic Conversion - [|cffffcc00Level 3|r],(|cffffcc00W|r) Demonic Conversion - [|cffffcc00Level 4|r]
 
 [a0b1]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Midnight Pulse - [|cffffcc00Level 1|r],(|cffffcc00E|r) Midnight Pulse - [|cffffcc00Level 2|r],(|cffffcc00E|r) Midnight Pulse - [|cffffcc00Level 3|r],(|cffffcc00E|r) Midnight Pulse - [|cffffcc00Level 4|r]
 
 [a1bx]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Black Hole - [|cffffcc00Level 1|r],(|cffffcc00R|r) Black Hole - [|cffffcc00Level 2|r],(|cffffcc00R|r) Black Hole - [|cffffcc00Level 3|r]
 
 [a2sl]
 Hotkey=R
+Researchhotkey=R
 
 [a2tx]
 Hotkey=R
+Researchhotkey=R
 
 // 巫妖
 [a07f]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Frost Nova - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Frost Nova - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Frost Nova - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Frost Nova - [|cffffcc00Level 4|r]
 
 [a08r]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Frost Armor - [|cffffcc00Level 1|r],(|cffffcc00W|r) Frost Armor - [|cffffcc00Level 2|r],(|cffffcc00W|r) Frost Armor - [|cffffcc00Level 3|r]
 
 [a053]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Dark Ritual - [|cffffcc00Level 1|r],(|cffffcc00E|r) Dark Ritual - [|cffffcc00Level 2|r],(|cffffcc00E|r) Dark Ritual - [|cffffcc00Level 3|r],(|cffffcc00E|r) Dark Ritual - [|cffffcc00Level 4|r]
 
 [a05t]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Chain Frost - [|cffffcc00Level 1|r],(|cffffcc00R|r) Chain Frost - [|cffffcc00Level 2|r],(|cffffcc00R|r) Chain Frost - [|cffffcc00Level 3|r]
 
 [a08h]
 Hotkey=R
+Researchhotkey=R
 
 // NEC
 [a05v]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Death Pulse - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Death Pulse - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Death Pulse - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Death Pulse - [|cffffcc00Level 4|r]
 
 [a067]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Reaper's Scythe - [|cffffcc00Level 1|r],(|cffffcc00R|r) Reaper's Scythe - [|cffffcc00Level 2|r],(|cffffcc00R|r) Reaper's Scythe - [|cffffcc00Level 3|r]
 
 [a08p]
 Hotkey=R
+Researchhotkey=R
 
 // 骨法
 [a0mt]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Nether Blast - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Nether Blast - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Nether Blast - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Nether Blast - [|cffffcc00Level 4|r]
 
 [a2td]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Decrepify - [|cffffcc00Level 1|r],(|cffffcc00W|r) Decrepify - [|cffffcc00Level 2|r],(|cffffcc00W|r) Decrepify - [|cffffcc00Level 3|r],(|cffffcc00W|r) Decrepify - [|cffffcc00Level 4|r]
 
 [a2wj]
 Hotkey=W
+Researchhotkey=W
 
 [a0ce]
 Hotkey=W
+Researchhotkey=W
 
 [a09d]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Nether Ward - [|cffffcc00Level 1|r],(|cffffcc00E|r) Nether Ward - [|cffffcc00Level 2|r],(|cffffcc00E|r) Nether Ward - [|cffffcc00Level 3|r],(|cffffcc00E|r) Nether Ward - [|cffffcc00Level 4|r]
 
 [a0cc]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Life Drain - [|cffffcc00Level 1|r],(|cffffcc00R|r) Life Drain - [|cffffcc00Level 2|r],(|cffffcc00R|r) Life Drain - [|cffffcc00Level 3|r]
 
 [a02z]
 Hotkey=R
+Researchhotkey=R
 
 [a08t]
 Hotkey=E
+Researchhotkey=E
 
 // 黑鸟
 [a0oi]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Arcane Orb - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Arcane Orb - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Arcane Orb - [|cffffcc00Level 3|r]
 
 [a0oj]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Astral Imprisonment - [|cffffcc00Level 1|r],(|cffffcc00W|r) Astral Imprisonment - [|cffffcc00Level 2|r],(|cffffcc00W|r) Astral Imprisonment - [|cffffcc00Level 3|r],(|cffffcc00W|r) Astral Imprisonment - [|cffffcc00Level 4|r]
 
 [a0ok]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Sanity's Eclipse - [|cffffcc00Level 1|r],(|cffffcc00R|r) Sanity's Eclipse - [|cffffcc00Level 2|r],(|cffffcc00R|r) Sanity's Eclipse - [|cffffcc00Level 3|r]
 
 [a1vw]
 Hotkey=R
+Researchhotkey=R
 
 // 女王
 [a0q7]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Shadow Strike - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Shadow Strike - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Shadow Strike - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Shadow Strike - [|cffffcc00Level 4|r]
 
 [a0me]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Blink - [|cffffcc00Level 1|r],(|cffffcc00W|r) Blink - [|cffffcc00Level 2|r],(|cffffcc00W|r) Blink - [|cffffcc00Level 3|r],(|cffffcc00W|r) Blink - [|cffffcc00Level 4|r]
 
 [a04a]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Scream of Pain - [|cffffcc00Level 1|r],(|cffffcc00E|r) Scream of Pain - [|cffffcc00Level 2|r],(|cffffcc00E|r) Scream of Pain - [|cffffcc00Level 3|r],(|cffffcc00E|r) Scream of Pain - [|cffffcc00Level 4|r]
 
 [a28r]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Sonic Wave - [|cffffcc00Level 1|r],(|cffffcc00R|r) Sonic Wave - [|cffffcc00Level 2|r],(|cffffcc00R|r) Sonic Wave - [|cffffcc00Level 3|r]
 
 [a28s]
 Hotkey=R
+Researchhotkey=R
 
 [a306]
 Hotkey=R
+Researchhotkey=R
 
 [a307]
 Hotkey=R
+Researchhotkey=R
 
 // 术士
 [a0j5]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Fatal Bonds - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Fatal Bonds - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Fatal Bonds - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Fatal Bonds - [|cffffcc00Level 4|r]
 
 [a0as]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Shadow Word - [|cffffcc00Level 1|r],(|cffffcc00W|r) Shadow Word - [|cffffcc00Level 2|r],(|cffffcc00W|r) Shadow Word - [|cffffcc00Level 3|r],(|cffffcc00W|r) Shadow Word - [|cffffcc00Level 4|r]
 
 [a06p]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Upheaval - [|cffffcc00Level 1|r],(|cffffcc00E|r) Upheaval - [|cffffcc00Level 2|r],(|cffffcc00E|r) Upheaval - [|cffffcc00Level 3|r],(|cffffcc00E|r) Upheaval - [|cffffcc00Level 4|r]
 
 [s008]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Rain of Chaos - [|cffffcc00Level 1|r],(|cffffcc00R|r) Rain of Chaos - [|cffffcc00Level 2|r],(|cffffcc00R|r) Rain of Chaos - [|cffffcc00Level 3|r]
 
 [s00u]
 Hotkey=R
+Researchhotkey=R
 
 // 毒狗
 [a1s8]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Disruption - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Disruption - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Disruption - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Disruption - [|cffffcc00Level 4|r]
 
 [a1sb]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Soul Catcher - [|cffffcc00Level 1|r],(|cffffcc00W|r) Soul Catcher - [|cffffcc00Level 2|r],(|cffffcc00W|r) Soul Catcher - [|cffffcc00Level 3|r],(|cffffcc00W|r) Soul Catcher - [|cffffcc00Level 4|r]
 
 [a1s4]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Shadow Poison - [|cffffcc00Level 1|r],(|cffffcc00E|r) Shadow Poison - [|cffffcc00Level 2|r],(|cffffcc00E|r) Shadow Poison - [|cffffcc00Level 3|r],(|cffffcc00E|r) Shadow Poison - [|cffffcc00Level 4|r]
 
 [a1sa]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Demonic Purge - [|cffffcc00Level 1|r],(|cffffcc00R|r) Demonic Purge - [|cffffcc00Level 2|r],(|cffffcc00R|r) Demonic Purge - [|cffffcc00Level 3|r]
 
 [a2xb]
 Hotkey=R
+Researchhotkey=R
 
 [a2xc]
 Hotkey=R
+Researchhotkey=R
 
 [a2xd]
 Hotkey=R
+Researchhotkey=R
 
 [a2xe]
 Hotkey=R
+Researchhotkey=R
 
 [a2xh]
 Hotkey=R
+Researchhotkey=R
 
 [a2xi]
 Hotkey=R
+Researchhotkey=R
 
 [a2y4]
 Hotkey=R
+Researchhotkey=R
 
 [a1s9]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Release Poison
 
 // 船长
 [a136]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Torrent - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Torrent - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Torrent - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Torrent - [|cffffcc00Level 4|r]
 
 [a13t]
 Hotkey=W
+Researchhotkey=W
 Tip=Tidebringer - [|cffffcc00Level 1|r],Tidebringer - [|cffffcc00Level 2|r],Tidebringer - [|cffffcc00Level 3|r],Tidebringer - [|cffffcc00Level 4|r]
 
 [a11n]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) X Marks The Spot - [|cffffcc00Level 1|r],(|cffffcc00E|r) X Marks The Spot - [|cffffcc00Level 2|r],(|cffffcc00E|r) X Marks The Spot - [|cffffcc00Level 3|r],(|cffffcc00E|r) X Marks The Spot - [|cffffcc00Level 4|r]
 
 [a13d]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) X Marks The Spot Return
 
 [a11k]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Ghost Ship - [|cffffcc00Level 1|r],(|cffffcc00R|r) Ghost Ship - [|cffffcc00Level 2|r],(|cffffcc00R|r) Ghost Ship - [|cffffcc00Level 3|r]
 
 [a2xx]
 Hotkey=R
+Researchhotkey=R
 
 // 兽王
 [a0o1]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Wild Axes - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Wild Axes - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Wild Axes - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Wild Axes - [|cffffcc00Level 4|r]
 
 [a0oo]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Call of the Wild - [|cffffcc00Level 1|r],(|cffffcc00W|r) Call of the Wild - [|cffffcc00Level 2|r],(|cffffcc00W|r) Call of the Wild - [|cffffcc00Level 3|r],(|cffffcc00W|r) Call of the Wild - [|cffffcc00Level 4|r]
 
 [a2u5]
 Hotkey=D
+Researchhotkey=D
 
 [a0o2]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Primal Roar - [|cffffcc00Level 1|r],(|cffffcc00R|r) Primal Roar - [|cffffcc00Level 2|r],(|cffffcc00R|r) Primal Roar - [|cffffcc00Level 3|r]
 
 [a289]
 Hotkey=R
+Researchhotkey=R
 
 [a13z]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Invisibility
 
 // 人马
 [a00s]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Hoof Stomp - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Hoof Stomp - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Hoof Stomp - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Hoof Stomp - [|cffffcc00Level 4|r]
 
 [a2on]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Double Edge - [|cffffcc00Level 1|r],(|cffffcc00W|r) Double Edge - [|cffffcc00Level 2|r],(|cffffcc00W|r) Double Edge - [|cffffcc00Level 3|r],(|cffffcc00W|r) Double Edge - [|cffffcc00Level 4|r]
 
 [a2o6]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Stampede - [|cffffcc00Level 1|r],(|cffffcc00R|r) Stampede - [|cffffcc00Level 2|r],(|cffffcc00R|r) Stampede - [|cffffcc00Level 3|r]
 
 [a32k]
 Hotkey=R
+Researchhotkey=R
 
 // 小牛
 [a0sk]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Fissure - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Fissure - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Fissure - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Fissure - [|cffffcc00Level 4|r]
 
 [a0dl]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Enchant Totem - [|cffffcc00Level 1|r],(|cffffcc00W|r) Enchant Totem - [|cffffcc00Level 2|r],(|cffffcc00W|r) Enchant Totem - [|cffffcc00Level 3|r],(|cffffcc00W|r) Enchant Totem - [|cffffcc00Level 4|r]
 
 [a0dh]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Echo Slam - [|cffffcc00Level 1|r],(|cffffcc00R|r) Echo Slam - [|cffffcc00Level 2|r],(|cffffcc00R|r) Echo Slam - [|cffffcc00Level 3|r]
 
 [a1ob]
 Hotkey=R
+Researchhotkey=R
 
 // 全能
 [a08n]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Purification - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Purification - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Purification - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Purification - [|cffffcc00Level 4|r]
 
 [a08v]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Repel - [|cffffcc00Level 1|r],(|cffffcc00W|r) Repel - [|cffffcc00Level 2|r],(|cffffcc00W|r) Repel - [|cffffcc00Level 3|r],(|cffffcc00W|r) Repel - [|cffffcc00Level 4|r]
 
 [a0er]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Guardian Angel - [|cffffcc00Level 1|r],(|cffffcc00R|r) Guardian Angel - [|cffffcc00Level 2|r],(|cffffcc00R|r) Guardian Angel - [|cffffcc00Level 3|r]
 
 [a2s8]
 Hotkey=R
+Researchhotkey=R
 
 [a2u2]
 Hotkey=R
+Researchhotkey=R
 
 // 熊猫
 [a06m]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Thunder Clap - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Thunder Clap - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Thunder Clap - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Thunder Clap - [|cffffcc00Level 4|r]
 
 [a0mq]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Primal Split - [|cffffcc00Level 1|r],(|cffffcc00R|r) Primal Split - [|cffffcc00Level 2|r],(|cffffcc00R|r) Primal Split - [|cffffcc00Level 3|r]
 
 [a1b6]
 Hotkey=R
+Researchhotkey=R
 
 // 斯温
 [a190]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Storm Bolt - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Storm Bolt - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Storm Bolt - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Storm Bolt - [|cffffcc00Level 4|r]
 
 [a2is]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Warcry - [|cffffcc00Level 1|r],(|cffffcc00E|r) Warcry - [|cffffcc00Level 2|r],(|cffffcc00E|r) Warcry - [|cffffcc00Level 3|r],(|cffffcc00E|r) Warcry - [|cffffcc00Level 4|r]
 
 [a1wh]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) God Strength - [|cffffcc00Level 1|r],(|cffffcc00R|r) God Strength - [|cffffcc00Level 2|r],(|cffffcc00R|r) God Strength - [|cffffcc00Level 3|r]
 
 [a2sy]
 Hotkey=R
+Researchhotkey=R
 
 // 小小
 [a0ll]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Avalanche - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Avalanche - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Avalanche - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Avalanche - [|cffffcc00Level 4|r]
 
 [a0bz]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Toss - [|cffffcc00Level 1|r],(|cffffcc00W|r) Toss - [|cffffcc00Level 2|r],(|cffffcc00W|r) Toss - [|cffffcc00Level 3|r],(|cffffcc00W|r) Toss - [|cffffcc00Level 4|r]
 
 [a1vh]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) War Club
 
 // 大牛
 [a1aa]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Echo Stomp - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Echo Stomp - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Echo Stomp - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Echo Stomp - [|cffffcc00Level 4|r]
 
 [a1a8]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Ancestral Spirit - [|cffffcc00Level 1|r],(|cffffcc00W|r) Ancestral Spirit - [|cffffcc00Level 2|r],(|cffffcc00W|r) Ancestral Spirit - [|cffffcc00Level 3|r],(|cffffcc00W|r) Ancestral Spirit - [|cffffcc00Level 4|r]
 
 [a2ni]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) End Ancestral Spirit - [|cffffcc00Level 1|r],(|cffffcc00W|r) End Ancestral Spirit - [|cffffcc00Level 2|r],(|cffffcc00W|r) End Ancestral Spirit - [|cffffcc00Level 3|r],(|cffffcc00W|r) End Ancestral Spirit - [|cffffcc00Level 4|r]
 
 [a1a1]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Earth Splitter - [|cffffcc00Level 1|r],(|cffffcc00R|r) Earth Splitter - [|cffffcc00Level 2|r],(|cffffcc00R|r) Earth Splitter - [|cffffcc00Level 3|r]
 
 [a0nn]
 Hotkey=R
+Researchhotkey=R
 
 [a2zh]
 Hotkey=R
+Researchhotkey=R
 
 [a2lk]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Echo Stomp
 
 // 大树
 [a01z]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Nature's Guise - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Nature's Guise - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Nature's Guise - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Nature's Guise - [|cffffcc00Level 4|r]
 
 [a26n]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Leech Seed - [|cffffcc00Level 1|r],(|cffffcc00W|r) Leech Seed - [|cffffcc00Level 2|r],(|cffffcc00W|r) Leech Seed - [|cffffcc00Level 3|r],(|cffffcc00W|r) Leech Seed - [|cffffcc00Level 4|r]
 
 [a2ml]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Living Armor - [|cffffcc00Level 1|r],(|cffffcc00E|r) Living Armor - [|cffffcc00Level 2|r],(|cffffcc00E|r) Living Armor - [|cffffcc00Level 3|r],(|cffffcc00E|r) Living Armor - [|cffffcc00Level 4|r]
 
 [a07z]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Overgrowth - [|cffffcc00Level 1|r],(|cffffcc00R|r) Overgrowth - [|cffffcc00Level 2|r],(|cffffcc00R|r) Overgrowth - [|cffffcc00Level 3|r]
 
 [a01v]
 Hotkey=D
+Researchhotkey=D
 
 // 小精灵
 [a1ta]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Tether - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Tether - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Tether - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Tether - [|cffffcc00Level 4|r]
 
 [a1t8]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Spirits - [|cffffcc00Level 1|r],(|cffffcc00W|r) Spirits - [|cffffcc00Level 2|r],(|cffffcc00W|r) Spirits - [|cffffcc00Level 3|r],(|cffffcc00W|r) Spirits - [|cffffcc00Level 4|r]
 
 [a28q]
 Hotkey=F
+Researchhotkey=F
 Tip=(|cffffcc00F|r) Overcharge - [|cffffcc00Level 1|r],(|cffffcc00F|r) Overcharge - [|cffffcc00Level 2|r],(|cffffcc00F|r) Overcharge - [|cffffcc00Level 3|r],(|cffffcc00F|r) ,(|cffffcc00F|r) Overcharge - [|cffffcc00Level 4|r]
 
 [a1tb]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Relocate - [|cffffcc00Level 1|r],(|cffffcc00R|r) Relocate - [|cffffcc00Level 2|r],(|cffffcc00R|r) Relocate - [|//cffffcc00Level 3|r]
 
 [a1tu]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) End Tether
 
 [a1u2]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Pull Out
 
 [a1u3]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Pull In
 
 [a24b]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Pull Out
 
 [a24a]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Pull In
 
 // 凤凰
 [a1rj]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Icarus Dive - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Icarus Dive - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Icarus Dive - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Icarus Dive - [|cffffcc00Level 4|r]
 
 [a1yx]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Fire Spirits - [|cffffcc00Level 1|r],(|cffffcc00W|r) Fire Spirits - [|cffffcc00Level 2|r],(|cffffcc00W|r) Fire Spirits - [|cffffcc00Level 3|r],(|cffffcc00W|r) Fire Spirits - [|cffffcc00Level 4|r]
 
 [a1yy]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Sun Ray - [|cffffcc00Level 1|r],(|cffffcc00E|r) Sun Ray - [|cffffcc00Level 2|r],(|cffffcc00E|r) Sun Ray - [|cffffcc00Level 3|r],(|cffffcc00E|r) Sun Ray - [|cffffcc00Level 4|r]
 
 [a1rk]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Supernova - [|cffffcc00Level 1|r],(|cffffcc00R|r) Supernova - [|cffffcc00Level 2|r],(|cffffcc00R|r) Supernova - [|cffffcc00Level 3|r]
 
 [a2yr]
 Hotkey=R
+Researchhotkey=R
 
 [a205]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Activate Sunray Movement
 
 [a20n]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Icarus Dive
 
 [a1z2]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Target Fire Spirits
 
 [a1z3]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Sun Ray
 
 // 军团
 [a2jb]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Overwhelming Odds - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Overwhelming Odds - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Overwhelming Odds - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Overwhelming Odds - [|cffffcc00Level 4|r]
 
 [a2j2]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Press The Attack - [|cffffcc00Level 1|r],(|cffffcc00W|r) Press The Attack - [|cffffcc00Level 2|r],(|cffffcc00W|r) Press The Attack - [|cffffcc00Level 3|r],(|cffffcc00W|r) Press The Attack - [|cffffcc00Level 4|r]
 
 [a2ci]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Duel - [|cffffcc00Level 1|r],(|cffffcc00R|r) Duel - [|cffffcc00Level 2|r],(|cffffcc00R|r) Duel - [|cffffcc00Level 3|r]
 
 [a2sb]
 Hotkey=R
+Researchhotkey=R
 
 // 海民
 [a1yo]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Ice Shards - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Ice Shards - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Ice Shards - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Ice Shards - [|cffffcc00Level 4|r]
 
 [a1s7]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Snowball - [|cffffcc00Level 1|r],(|cffffcc00W|r) Snowball - [|cffffcc00Level 2|r],(|cffffcc00W|r) Snowball - [|cffffcc00Level 3|r],(|cffffcc00W|r) Snowball - [|cffffcc00Level 4|r]
 
 [a1yr]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Frozen Sigil - [|cffffcc00Level 1|r],(|cffffcc00E|r) Frozen Sigil - [|cffffcc00Level 2|r],(|cffffcc00E|r) Frozen Sigil - [|cffffcc00Level 3|r],(|cffffcc00E|r) Frozen Sigil - [|cffffcc00Level 4|r]
 
 [a1yq]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Walrus Punch - [|cffffcc00Level 1|r],(|cffffcc00R|r) Walrus Punch - [|cffffcc00Level 2|r],(|cffffcc00R|r) Walrus Punch - [|cffffcc00Level 3|r]
 
 // 伐木机
 [a2fk]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Whirling Death - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Whirling Death - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Whirling Death - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Whirling Death - [|cffffcc00Level 4|r]
 
 [a2e3]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Timber Chain - [|cffffcc00Level 1|r],(|cffffcc00W|r) Timber Chain - [|cffffcc00Level 2|r],(|cffffcc00W|r) Timber Chain - [|cffffcc00Level 3|r],(|cffffcc00W|r) Timber Chain - [|cffffcc00Level 4|r]
 
 [a2e5]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Chakram - [|cffffcc00Level 1|r],(|cffffcc00R|r) Chakram - [|cffffcc00Level 2|r],(|cffffcc00R|r) Chakram - [|cffffcc00Level 3|r]
 
 [a2sh]
 Hotkey=R
+Researchhotkey=R
 
 [a2si]
 Hotkey=D
+Researchhotkey=D
 
 [a2fx]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Return Chakram
 
 [a2dv]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Return Chakram
 
 [a2e6]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Return Chakram
 
 [a2yo]
 Hotkey=D
+Researchhotkey=D
 
 // 炼金
 [a0il]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Acid Spray - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Acid Spray - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Acid Spray - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Acid Spray - [|cffffcc00Level 4|r]
 
 [a1ni]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Unstable Concoction - [|cffffcc00Level 1|r],(|cffffcc00D|r) Unstable Concoction - [|cffffcc00Level 2|r],(|cffffcc00D|r) Unstable Concoction - [|cffffcc00Level 3|r],(|cffffcc00D|r) Unstable Concoction - [|cffffcc00Level 4|r]
 
 [a1nh]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Release Unstable Concoction
 
 // 钢背
 [a0fw]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Viscous Nasal Goo - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Viscous Nasal Goo - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Viscous Nasal Goo - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Viscous Nasal Goo - [|cffffcc00Level 4|r]
 
 [a1h1]
 Hotkey=Q
+Researchhotkey=Q
 
 [a0gp]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Quill Spray - [|cffffcc00Level 1|r],(|cffffcc00W|r) Quill Spray - [|cffffcc00Level 2|r],(|cffffcc00W|r) Quill Spray - [|cffffcc00Level 3|r],(|cffffcc00W|r) Quill Spray - [|cffffcc00Level 4|r]
 
 // 发条
 [a0z4]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Battery Assault - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Battery Assault - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Battery Assault - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Battery Assault - [|cffffcc00Level 4|r]
 
 [a0z5]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Power Cog - [|cffffcc00Level 1|r],(|cffffcc00W|r) Power Cog - [|cffffcc00Level 2|r],(|cffffcc00W|r) Power Cog - [|cffffcc00Level 3|r],(|cffffcc00W|r) Power Cog - [|cffffcc00Level 4|r]
 
 [a0z6]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Rocket Flare - [|cffffcc00Level 1|r],(|cffffcc00E|r) Rocket Flare - [|cffffcc00Level 2|r],(|cffffcc00E|r) Rocket Flare - [|cffffcc00Level 3|r],(|cffffcc00E|r) Rocket Flare - [|cffffcc00Level 4|r]
 
 [a0z8]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Hookshot - [|cffffcc00Level 1|r],(|cffffcc00R|r) Hookshot - [|cffffcc00Level 2|r],(|cffffcc00R|r) Hookshot - [|cffffcc00Level 3|r]
 
 [a1cv]
 Hotkey=R
+Researchhotkey=R
 
 // 龙骑
 [a03f]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Breathe Fire - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Breathe Fire - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Breathe Fire - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Breathe Fire - [|cffffcc00Level 4|r]
 
 [a0ar]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Dragon Tail - [|cffffcc00Level 1|r],(|cffffcc00W|r) Dragon Tail - [|cffffcc00Level 2|r],(|cffffcc00W|r) Dragon Tail - [|cffffcc00Level 3|r],(|cffffcc00W|r) Dragon Tail - [|cffffcc00Level 4|r]
 
 [a2ai]
 Hotkey=W
+Researchhotkey=W
 
 [a03g]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Elder Dragon Form - [|cffffcc00Level 1|r],(|cffffcc00R|r) Elder Dragon Form - [|cffffcc00Level 2|r],(|cffffcc00R|r) Elder Dragon Form - [|cffffcc00Level 3|r]
 
 // 猛犸
 [a02s]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Shockwave - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Shockwave - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Shockwave - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Shockwave - [|cffffcc00Level 4|r]
 
 [a037]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Empower - [|cffffcc00Level 1|r],(|cffffcc00W|r) Empower - [|cffffcc00Level 2|r],(|cffffcc00W|r) Empower - [|cffffcc00Level 3|r],(|cffffcc00W|r) Empower - [|cffffcc00Level 4|r]
 
 [a1rd]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Skewer - [|cffffcc00Level 1|r],(|cffffcc00E|r) Skewer - [|cffffcc00Level 2|r],(|cffffcc00E|r) Skewer - [|cffffcc00Level 3|r],(|cffffcc00E|r) Skewer - [|cffffcc00Level 4|r]
 
 [a29l]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Reverse Polarity - [|cffffcc00Level 1|r],(|cffffcc00R|r) Reverse Polarity - [|cffffcc00Level 2|r],(|cffffcc00R|r) Reverse Polarity - [|cffffcc00Level 3|r]
 
 // 神灵
 [a0qp]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Inner Vitality - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Inner Vitality - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Inner Vitality - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Inner Vitality - [|cffffcc00Level 4|r]
 
 [a0qn]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Burning Spear - [|cffffcc00Level 1|r],(|cffffcc00W|r) Burning Spear - [|cffffcc00Level 2|r],(|cffffcc00W|r) Burning Spear - [|cffffcc00Level 3|r]
 
 [a0qr]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Life Break - [|cffffcc00Level 1|r],(|cffffcc00R|r) Life Break - [|cffffcc00Level 2|r],(|cffffcc00R|r) Life Break - [|cffffcc00Level 3|r]
 
 [a1b3]
 Hotkey=R
+Researchhotkey=R
 
 // 沙王
 [a06o]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Burrowstrike - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Burrowstrike - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Burrowstrike - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Burrowstrike - [|cffffcc00Level 4|r]
 
 [a0h0]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Sand Storm - [|cffffcc00Level 1|r],(|cffffcc00W|r) Sand Storm - [|cffffcc00Level 2|r],(|cffffcc00W|r) Sand Storm - [|cffffcc00Level 3|r],(|cffffcc00W|r) Sand Storm - [|cffffcc00Level 4|r]
 
 [a06r]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Epicenter - [|cffffcc00Level 1|r],(|cffffcc00R|r) Epicenter - [|cffffcc00Level 2|r],(|cffffcc00R|r) Epicenter - [|cffffcc00Level 3|r]
 
 [a1b4]
 Hotkey=R
+Researchhotkey=R
 
 // 白牛
 [a1p8]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Charge of Darkness - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Charge of Darkness - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Charge of Darkness - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Charge of Darkness - [|cffffcc00Level 4|r]
 
 [a1vu]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Charge of Darkness End
 
 [a312]
 Hotkey=Q
+Researchhotkey=Q
 
 [a0es]
 Hotkey=W
+Researchhotkey=W
 Tip=Empowering Haste - [|cffffcc00Level 1|r],Empowering Haste - [|cffffcc00Level 2|r],Empowering Haste - [|cffffcc00Level 3|r],Empowering Haste - [|cffffcc00Level 4|r]
 
 [a30f]
 Hotkey=W
+Researchhotkey=W
 
 [a0g4]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Nether Strike - [|cffffcc00Level 1|r],(|cffffcc00R|r) Nether Strike - [|cffffcc00Level 2|r],(|cffffcc00R|r) Nether Strike - [|cffffcc00Level 3|r]
 
 [a1d8]
 Hotkey=R
+Researchhotkey=R
 
 // 潮汐
 [a046]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Gush - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Gush - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Gush - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Gush - [|cffffcc00Level 4|r]
 
 [a226]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Anchor Smash - [|cffffcc00Level 1|r],(|cffffcc00E|r) Anchor Smash - [|cffffcc00Level 2|r],(|cffffcc00E|r) Anchor Smash - [|cffffcc00Level 3|r],(|cffffcc00E|r) Anchor Smash - [|cffffcc00Level 4|r]
 
 [a29i]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Ravage - [|cffffcc00Level 1|r],(|cffffcc00R|r) Ravage - [|cffffcc00Level 2|r],(|cffffcc00R|r) Ravage - [|cffffcc00Level 3|r]
 
 [a2ul]
 Hotkey=D
+Researchhotkey=D
 
 // 斧王
 [a0i6]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Berserker's Call - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Berserker's Call - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Berserker's Call - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Berserker's Call - [|cffffcc00Level 4|r]
 
 [a0s1]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Battle Hunger - [|cffffcc00Level 1|r],(|cffffcc00W|r) Battle Hunger - [|cffffcc00Level 2|r],(|cffffcc00W|r) Battle Hunger - [|cffffcc00Level 3|r],(|cffffcc00W|r) Battle Hunger - [|cffffcc00Level 4|r]
 
 [a0e2]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Culling Blade - [|cffffcc00Level 1|r],(|cffffcc00R|r) Culling Blade - [|cffffcc00Level 2|r],(|cffffcc00R|r) Culling Blade - [|cffffcc00Level 3|r]
 
 [a1mr]
 Hotkey=R
+Researchhotkey=R
 
 // CK
 [a055]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Chaos Bolt - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Chaos Bolt - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Chaos Bolt - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Chaos Bolt - [|cffffcc00Level 4|r]
 
 [a0rw]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Reality Rift - [|cffffcc00Level 1|r],(|cffffcc00W|r) Reality Rift - [|cffffcc00Level 2|r],(|cffffcc00W|r) Reality Rift - [|cffffcc00Level 3|r],(|cffffcc00W|r) Reality Rift - [|cffffcc00Level 4|r]
 
 [a03o]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Phantasm - [|cffffcc00Level 1|r],(|cffffcc00R|r) Phantasm - [|cffffcc00Level 2|r],(|cffffcc00R|r) Phantasm - [|cffffcc00Level 3|r]
 
 // DOOM
 [a10r]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Devour - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Devour - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Devour - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Devour - [|cffffcc00Level 4|r]
 
 [a1op]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Scorched Earth - [|cffffcc00Level 1|r],(|cffffcc00W|r) Scorched Earth - [|cffffcc00Level 2|r],(|cffffcc00W|r) Scorched Earth - [|cffffcc00Level 3|r],(|cffffcc00W|r) Scorched Earth - [|cffffcc00Level 4|r]
 
 [a094]
 Hotkey=E
+Researchhotkey=E
 
 [a0mu]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Doom - [|cffffcc00Level 1|r],(|cffffcc00R|r) Doom - [|cffffcc00Level 2|r],(|cffffcc00R|r) Doom - [|cffffcc00Level 3|r]
 
 [a0a2]
 Hotkey=R
+Researchhotkey=R
 
 [a1p0]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Stomp
 
 [a1oq]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Chain Lightning
 
 [a1ov]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Shockwave
 
 [a1ot]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Mana Burn
 
 [a1ou]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Purge
 
 [a1p4]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Tornado
 
 [a1oz]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Heal
 
 [a1os]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Clap
 
 [a1or]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Frost Armor
 
 [a1p6]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Ensnare
 
 [a1p5]
 Hotkey=F
+Researchhotkey=F
 Tip=(|cffffcc00F|r) Raise Skeletons
 
 // 小狗
 [a0t2]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Rage - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Rage - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Rage - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Rage - [|cffffcc00Level 4|r]
 
 [a2tt]
 Hotkey=Q
+Researchhotkey=Q
 
 [a194]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Open Wounds - [|cffffcc00Level 1|r],(|cffffcc00E|r) Open Wounds - [|cffffcc00Level 2|r],(|cffffcc00E|r) Open Wounds - [|cffffcc00Level 3|r],(|cffffcc00E|r) Open Wounds - [|cffffcc00Level 4|r]
 
 [a0sw]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Infest - [|cffffcc00Level 1|r],(|cffffcc00R|r) Infest - [|cffffcc00Level 2|r],(|cffffcc00R|r) Infest - [|cffffcc00Level 3|r]
 
 [a0ss]
 Hotkey=R
+Researchhotkey=R
 
 [a0sx]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Consume - [|cffffcc00Level 1|r],(|cffffcc00R|r) Consume - [|cffffcc00Level 2|r],(|cffffcc00R|r) Consume - [|cffffcc00Level 3|r]
 
 // LOA
 [a0i3]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Death Coil - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Death Coil - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Death Coil - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Death Coil - [|cffffcc00Level 4|r]
 
 [a0mf]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Aphotic Shield - [|cffffcc00Level 1|r],(|cffffcc00W|r) Aphotic Shield - [|cffffcc00Level 2|r],(|cffffcc00W|r) Aphotic Shield - [|cffffcc00Level 3|r],(|cffffcc00W|r) Aphotic Shield - [|cffffcc00Level 4|r]
 
 [a0ns]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Borrowed Time - [|cffffcc00Level 1|r],(|cffffcc00R|r) Borrowed Time - [|cffffcc00Level 2|r],(|cffffcc00R|r) Borrowed Time - [|cffffcc00Level 3|r]
 
 [a1da]
 Hotkey=R
+Researchhotkey=R
 
 // 狼人
 [a03d]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Summon Wolves - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Summon Wolves - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Summon Wolves - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Summon Wolves - [|cffffcc00Level 4|r]
 
 [a0zf]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Howl - [|cffffcc00Level 1|r],(|cffffcc00W|r) Howl - [|cffffcc00Level 2|r],(|cffffcc00W|r) Howl - [|cffffcc00Level 3|r],(|cffffcc00W|r) Howl - [|cffffcc00Level 4|r]
 
 [a093]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Shapeshift - [|cffffcc00Level 1|r],(|cffffcc00R|r) Shapeshift - [|cffffcc00Level 2|r],(|cffffcc00R|r) Shapeshift - [|cffffcc00Level 3|r]
 
 // 夜魔
 [a02h]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Void - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Void - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Void - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Void - [|cffffcc00Level 4|r]
 
 [a08c]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Crippling Fear - [|cffffcc00Level 1|r],(|cffffcc00W|r) Crippling Fear - [|cffffcc00Level 2|r],(|cffffcc00W|r) Crippling Fear - [|cffffcc00Level 3|r],(|cffffcc00W|r) Crippling Fear - [|cffffcc00Level 4|r]
 
 [a08e]
 Hotkey=W
+Researchhotkey=W
 
 [a03k]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Darkness - [|cffffcc00Level 1|r],(|cffffcc00R|r) Darkness - [|cffffcc00Level 2|r],(|cffffcc00R|r) Darkness - [|cffffcc00Level 3|r]
 
 [a1b0]
 Hotkey=R
+Researchhotkey=R
 
 // 大屁股
 [a01I]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) FireStorm - [|cffffcc00Level 1|r],(|cffffcc00Q|r) FireStorm - [|cffffcc00Level 2|r],(|cffffcc00Q|r) FireStorm - [|cffffcc00Level 3|r],(|cffffcc00Q|r) FireStorm - [|cffffcc00Level 4|r]
 
 [a0ra]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Pit of Malice - [|cffffcc00Level 1|r],(|cffffcc00W|r) Pit of Malice - [|cffffcc00Level 2|r],(|cffffcc00W|r) Pit of Malice - [|cffffcc00Level 3|r],(|cffffcc00W|r) Pit of Malice - [|cffffcc00Level 4|r]
 
 [a0r0]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Dark Portal - [|cffffcc00Level 1|r],(|cffffcc00R|r) Dark Portal - [|cffffcc00Level 2|r],(|cffffcc00R|r) Dark Portal - [|cffffcc00Level 3|r]
 
 [a2mb]
 Hotkey=R
+Researchhotkey=R
 
 // 屠夫
 [a06i]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Meat Hook - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Meat Hook - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Meat Hook - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Meat Hook - [|cffffcc00Level 4|r]
 
 [a2s1]
 Hotkey=Q
+Researchhotkey=Q
 
 [a06k]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Rot - [|cffffcc00Level 1|r],(|cffffcc00W|r) Rot - [|cffffcc00Level 2|r],(|cffffcc00W|r) Rot - [|cffffcc00Level 3|r],(|cffffcc00W|r) ,(|cffffcc00W|r) Rot - [|cffffcc00Level 4|r]
 
 [a0fl]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Dismember - [|cffffcc00Level 1|r],(|cffffcc00R|r) Dismember - [|cffffcc00Level 2|r],(|cffffcc00R|r) Dismember - [|cffffcc00Level 3|r]
 
 [a1cx]
 Hotkey=R
+Researchhotkey=R
 
 // SNK
 [a2s0]
 Hotkey=W
+Researchhotkey=W
 
 // 大鱼
 [a05c]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Sprint - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Sprint - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Sprint - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Sprint - [|cffffcc00Level 4|r]
 
 [a29k]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Slithereen Crush - [|cffffcc00Level 1|r],(|cffffcc00W|r) Slithereen Crush - [|cffffcc00Level 2|r],(|cffffcc00W|r) Slithereen Crush - [|cffffcc00Level 3|r],(|cffffcc00W|r) Slithereen Crush - [|cffffcc00Level 4|r]
 
 [a034]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Amplify Damage - [|cffffcc00Level 1|r],(|cffffcc00R|r) Amplify Damage - [|cffffcc00Level 2|r],(|cffffcc00R|r) Amplify Damage - [|cffffcc00Level 3|r]
 
 // 尸王
 [a15s]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Decay - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Decay - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Decay - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Decay - [|cffffcc00Level 4|r]
 
 [a0r5]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Soul Rip - [|cffffcc00Level 1|r],(|cffffcc00W|r) Soul Rip - [|cffffcc00Level 2|r],(|cffffcc00W|r) Soul Rip - [|cffffcc00Level 3|r],(|cffffcc00W|r) Soul Rip - [|cffffcc00Level 4|r]
 
 [a15v]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Tombstone - [|cffffcc00Level 1|r],(|cffffcc00E|r) Tombstone - [|cffffcc00Level 2|r],(|cffffcc00E|r) Tombstone - [|cffffcc00Level 3|r],(|cffffcc00E|r) Tombstone - [|cffffcc00Level 4|r]
 
 [a15j]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Flesh Golem - [|cffffcc00Level 1|r],(|cffffcc00R|r) Flesh Golem - [|cffffcc00Level 2|r],(|cffffcc00R|r) Flesh Golem - [|cffffcc00Level 3|r]
 
 // 敌法
 [a0e3]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Mana Void - [|cffffcc00Level 1|r],(|cffffcc00R|r) Mana Void - [|cffffcc00Level 2|r],(|cffffcc00R|r) Mana Void - [|cffffcc00Level 3|r]
 
 [a2we]
 Hotkey=R
+Researchhotkey=R
 
 // 火枪
 [a064]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Scatter Shot - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Scatter Shot - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Scatter Shot - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Scatter Shot - [|cffffcc00Level 4|r]
 
 [a2zo]
 Hotkey=Q
+Researchhotkey=Q
 
 [a2zp]
 Hotkey=Q
+Researchhotkey=Q
 
 [a2zq]
 Hotkey=Q
+Researchhotkey=Q
 
 [a2zr]
 Hotkey=Q
+Researchhotkey=Q
 
 [a03s]
 Hotkey=D
+Researchhotkey=D
 Tip=Headshot - [|cffffcc00Level 1|r],Headshot - [|cffffcc00Level 2|r],Headshot - [|cffffcc00Level 3|r],Headshot - [|cffffcc00Level 4|r]
 
 [a04p]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Assassinate - [|cffffcc00Level 1|r],(|cffffcc00R|r) Assassinate - [|cffffcc00Level 2|r],(|cffffcc00R|r) Assassinate - [|cffffcc00Level 3|r]
 
 // 主宰
 [a05g]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Blade Fury - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Blade Fury - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Blade Fury - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Blade Fury - [|cffffcc00Level 4|r]
 
 [a047]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Healing Ward - [|cffffcc00Level 1|r],(|cffffcc00W|r) Healing Ward - [|cffffcc00Level 2|r],(|cffffcc00W|r) Healing Ward - [|cffffcc00Level 3|r],(|cffffcc00W|r) Healing Ward - [|cffffcc00Level 4|r]
 
 [a0m1]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Omnislash - [|cffffcc00Level 1|r],(|cffffcc00R|r) Omnislash - [|cffffcc00Level 2|r],(|cffffcc00R|r) Omnislash - [|cffffcc00Level 3|r]
 
 [a1ax]
 Hotkey=R
+Researchhotkey=R
 
 // 熊德
 [a0a5]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Summon Spirit Bear - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Summon Spirit Bear - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Summon Spirit Bear - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Summon Spirit Bear - [|cffffcc00Level 4|r]
 
 [a1ef]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Rabid - [|cffffcc00Level 1|r],(|cffffcc00W|r) Rabid - [|cffffcc00Level 2|r],(|cffffcc00W|r) Rabid - [|cffffcc00Level 3|r]
 
 [a1ee]
 Hotkey=W
+Researchhotkey=W
 
 [a1eh]
 Hotkey=W
+Researchhotkey=W
 
 [a1ei]
 Hotkey=W
+Researchhotkey=W
 
 [a1eg]
 Hotkey=W
+Researchhotkey=W
 
 [a0ag]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) True Form - [|cffffcc00Level 1|r],(|cffffcc00R|r) True Form - [|cffffcc00Level 2|r],(|cffffcc00R|r) True Form - [|cffffcc00Level 3|r]
 
 [a1ec]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Battle Cry
 
 [a1ed]
 Hotkey=D
+Researchhotkey=D
 
 [a0ai]
 Hotkey=D
+Researchhotkey=D
 
 [a0a7]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Return
 
 // 月骑
 [a042]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Lucent Beam - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Lucent Beam - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Lucent Beam - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Lucent Beam - [|cffffcc00Level 4|r]
 
 [a054]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Eclipse - [|cffffcc00Level 1|r],(|cffffcc00R|r) Eclipse - [|cffffcc00Level 2|r],(|cffffcc00R|r) Eclipse - [|cffffcc00Level 3|r]
 
 [a00u]
 Hotkey=R
+Researchhotkey=R
 
 // 水人
 [a0fn]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Waveform - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Waveform - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Waveform - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Waveform - [|cffffcc00Level 4|r]
 
 [a0g6]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Adaptive Strike - [|cffffcc00Level 1|r],(|cffffcc00W|r) Adaptive Strike - [|cffffcc00Level 2|r],(|cffffcc00W|r) Adaptive Strike - [|cffffcc00Level 3|r],(|cffffcc00W|r) Adaptive Strike - [|cffffcc00Level 4|r]
 
 [a0g8]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Replicate - [|cffffcc00Level 1|r],(|cffffcc00R|r) Replicate - [|cffffcc00Level 2|r],(|cffffcc00R|r) Replicate - [|cffffcc00Level 3|r]
 
 [a0gc]
 Hotkey=R
+Researchhotkey=R
 
 [a0kx]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Agility Morph - [|cffffcc00Level 1|r],(|cffffcc00E|r) Agility Morph - [|cffffcc00Level 2|r],(|cffffcc00E|r) Agility Morph - [|cffffcc00Level 3|r]
 
 [a0kw]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Strength Morph - [|cffffcc00Level 1|r],Morph - [|cffffcc00Level 2|r],Morph - [|cffffcc00Level 3|r],Morph - [|cffffcc00Level 4|r]
 
 // 小纳迦
 [a063]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Mirror Image - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Mirror Image - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Mirror Image - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Mirror Image - [|cffffcc00Level 4|r]
 
 [a24d]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Ensnare - [|cffffcc00Level 1|r],(|cffffcc00W|r) Ensnare - [|cffffcc00Level 2|r],(|cffffcc00W|r) Ensnare - [|cffffcc00Level 3|r],(|cffffcc00W|r) Ensnare - [|cffffcc00Level 4|r]
 
 [a2ku]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Rip Tide - [|cffffcc00Level 1|r],(|cffffcc00E|r) Rip Tide - [|cffffcc00Level 2|r],(|cffffcc00E|r) Rip Tide - [|cffffcc00Level 3|r],(|cffffcc00E|r) Rip Tide - [|cffffcc00Level 4|r]
 
 [a07u]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Song of the Siren - [|cffffcc00Level 1|r],(|cffffcc00R|r) Song of the Siren - [|cffffcc00Level 2|r],(|cffffcc00R|r) Song of the Siren - [|cffffcc00Level 3|r]
 
 [a2sr]
 Hotkey=R
+Researchhotkey=R
 
 [a24e]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Song of the Siren End - [|cffffcc00Level 1|r],(|cffffcc00R|r) Song of the Siren End - [|cffffcc00Level 2|r],(|cffffcc00R|r) Song of the Siren End - [|cffffcc00Level 3|r]
 
 // 猴子
 [a10d]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Spirit Lance - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Spirit Lance - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Spirit Lance - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Spirit Lance - [|cffffcc00Level 4|r]
 
 [a0d7]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Doppelwalk - [|cffffcc00Level 1|r],(|cffffcc00W|r) Doppelwalk - [|cffffcc00Level 2|r],(|cffffcc00W|r) Doppelwalk - [|cffffcc00Level 3|r],(|cffffcc00W|r) Doppelwalk - [|cffffcc00Level 4|r]
 
 [a2w7]
 Hotkey=W
+Researchhotkey=W
 
 [a30c]
 Hotkey=W
+Researchhotkey=W
 
 // 白虎
 [a0kv]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Starfall - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Starfall - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Starfall - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Starfall - [|cffffcc00Level 4|r]
 
 [a33e]
 Hotkey=Q
+Researchhotkey=Q
 
 [a0l8]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Elune's Arrow - [|cffffcc00Level 1|r],(|cffffcc00W|r) Elune's Arrow - [|cffffcc00Level 2|r],(|cffffcc00W|r) Elune's Arrow - [|cffffcc00Level 3|r],(|cffffcc00W|r) Elune's Arrow - [|cffffcc00Level 4|r]
 
 [a0ln]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Leap - [|cffffcc00Level 1|r],(|cffffcc00E|r) Leap - [|cffffcc00Level 2|r],(|cffffcc00E|r) Leap - [|cffffcc00Level 3|r],(|cffffcc00E|r) Leap - [|cffffcc00Level 4|r]
 
 [a0ku]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Moonlight Shadow - [|cffffcc00Level 1|r],(|cffffcc00R|r) Moonlight Shadow - [|cffffcc00Level 2|r],(|cffffcc00R|r) Moonlight Shadow - [|cffffcc00Level 3|r]
 
 // 隐刺
 [a0rg]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Smoke Screen - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Smoke Screen - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Smoke Screen - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Smoke Screen - [|cffffcc00Level 4|r]
 
 [a0k9]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Blink Strike - [|cffffcc00Level 1|r],(|cffffcc00W|r) Blink Strike - [|cffffcc00Level 2|r],(|cffffcc00W|r) Blink Strike - [|cffffcc00Level 3|r],(|cffffcc00W|r) Blink Strike - [|cffffcc00Level 4|r]
 
 [a2yv]
 Hotkey=W
+Researchhotkey=W
 
 [a2yw]
 Hotkey=W
+Researchhotkey=W
 
 [a2yx]
 Hotkey=W
+Researchhotkey=W
 
 [a2yy]
 Hotkey=W
+Researchhotkey=W
 
 [a2yz]
 Hotkey=W
+Researchhotkey=W
 
 [a2z0]
 Hotkey=W
+Researchhotkey=W
 
 [a2zl]
 Hotkey=W
+Researchhotkey=W
 
 // 巨魔
 [a0be]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Berserker Rage - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Berserker Rage - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Berserker Rage - [|cffffcc00Level 3|r],(|cffffcc00Q|r) ,(|cffffcc00Q|r) Berserker Rage - [|cffffcc00Level 4|r]
 
 [a21l]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Whirling Axes - [|cffffcc00Level 1|r],(|cffffcc00W|r) Whirling Axes - [|cffffcc00Level 2|r],(|cffffcc00W|r) Whirling Axes - [|cffffcc00Level 3|r]
 
 [a21m]
 Hotkey=W
+Researchhotkey=W
 
 [a21n]
 Hotkey=W
+Researchhotkey=W
 
 [a1ej]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Rampage - [|cffffcc00Level 1|r],(|cffffcc00R|r) Rampage - [|cffffcc00Level 2|r],(|cffffcc00R|r) Rampage - [|cffffcc00Level 3|r]
 
 // 飞机
 [a1so]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Rocket Barrage - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Rocket Barrage - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Rocket Barrage - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Rocket Barrage - [|cffffcc00Level 4|r]
 
 [a1sq]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Homing Missile - [|cffffcc00Level 1|r],(|cffffcc00W|r) Homing Missile - [|cffffcc00Level 2|r],(|cffffcc00W|r) Homing Missile - [|cffffcc00Level 3|r],(|cffffcc00W|r) Homing Missile - [|cffffcc00Level 4|r]
 
 [a229]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Flak Cannon - [|cffffcc00Level 1|r],(|cffffcc00E|r) Flak Cannon - [|cffffcc00Level 2|r],(|cffffcc00E|r) Flak Cannon - [|cffffcc00Level 3|r],(|cffffcc00E|r) Flak Cannon - [|cffffcc00Level 4|r]
 
 [a1t5]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Call Down - [|cffffcc00Level 1|r],(|cffffcc00R|r) Call Down - [|cffffcc00Level 2|r],(|cffffcc00R|r) Call Down - [|cffffcc00Level 3|r]
 
 [a235]
 Hotkey=R
+Researchhotkey=R
 
 // 赏金
 [a004]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Shuriken Toss - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Shuriken Toss - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Shuriken Toss - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Shuriken Toss - [|cffffcc00Level 4|r]
 
 [a07a]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Wind Walk - [|cffffcc00Level 1|r],(|cffffcc00E|r) Wind Walk - [|cffffcc00Level 2|r],(|cffffcc00E|r) Wind Walk - [|cffffcc00Level 3|r],(|cffffcc00E|r) Wind Walk - [|cffffcc00Level 4|r]
 
 [a0b4]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Track - [|cffffcc00Level 1|r],(|cffffcc00R|r) Track - [|cffffcc00Level 2|r],(|cffffcc00R|r) Track - [|cffffcc00Level 3|r]
 
 // 小黑
 [a026]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Frost Arrows - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Frost Arrows - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Frost Arrows - [|cffffcc00Level 3|r]
 
 [a0qb]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Silence - [|cffffcc00Level 1|r],(|cffffcc00W|r) Silence - [|cffffcc00Level 2|r],(|cffffcc00W|r) Silence - [|cffffcc00Level 3|r],(|cffffcc00W|r) Silence - [|cffffcc00Level 4|r]
 
 [a2wf]
 Hotkey=W
+Researchhotkey=W
 
 [a029]
 Hotkey=E
+Researchhotkey=E
 Tip=Trueshot Aura - [|cffffcc00Level 1|r],Trueshot Aura - [|cffffcc00Level 2|r],Trueshot Aura - [|cffffcc00Level 3|r],Trueshot Aura - [|cffffcc00Level 4|r]
 
 [a2o2]
 Hotkey=E
+Researchhotkey=E
 
 // JB脸
 [a0lk]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Time Walk - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Time Walk - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Time Walk - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Time Walk - [|cffffcc00Level 4|r]
 
 [a0j1]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Chronosphere - [|cffffcc00Level 1|r],(|cffffcc00R|r) Chronosphere - [|cffffcc00Level 2|r],(|cffffcc00R|r) Chronosphere - [|cffffcc00Level 3|r]
 
 [a1d7]
 Hotkey=R
+Researchhotkey=R
 
 // 地卜
 [a0nb]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Earthbind - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Earthbind - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Earthbind - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Earthbind - [|cffffcc00Level 4|r]
 
 [a0n8]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Poof - [|cffffcc00Level 1|r],(|cffffcc00W|r) Poof - [|cffffcc00Level 2|r],(|cffffcc00W|r) Poof - [|cffffcc00Level 3|r],(|cffffcc00W|r) Poof - [|cffffcc00Level 4|r]
 
 // 电棍
 [a1e7]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Plasma Field - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Plasma Field - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Plasma Field - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Plasma Field - [|cffffcc00Level 4|r]
 
 [a1dp]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Static Link - [|cffffcc00Level 1|r],(|cffffcc00W|r) Static Link - [|cffffcc00Level 2|r],(|cffffcc00W|r) Static Link - [|cffffcc00Level 3|r],(|cffffcc00W|r) Static Link - [|cffffcc00Level 4|r]
 
 [a1ao]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Eye of the Storm - [|cffffcc00Level 1|r],(|cffffcc00R|r) Eye of the Storm - [|cffffcc00Level 2|r],(|cffffcc00R|r) Eye of the Storm - [|cffffcc00Level 3|r]
 
 [a1uv]
 Hotkey=R
+Researchhotkey=R
 
 // 一姐
 [a1c0]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Split Shot - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Split Shot - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Split Shot - [|cffffcc00Level 3|r],(|cffffcc00Q|r) ,(|cffffcc00Q|r) Split Shot - [|cffffcc00Level 4|r]
 
 [a0g2]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Mystic Snake - [|cffffcc00Level 1|r],(|cffffcc00W|r) Mystic Snake - [|cffffcc00Level 2|r],(|cffffcc00W|r) Mystic Snake - [|cffffcc00Level 3|r],(|cffffcc00W|r) Mystic Snake - [|cffffcc00Level 4|r]
 
 [a26c]
 Hotkey=W
+Researchhotkey=W
 
 [a0mp]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Activate Mana Shield - [|cffffcc00Level 1|r],(|cffffcc00E|r) Activate Mana Shield - [|cffffcc00Level 2|r],(|cffffcc00E|r) Activate Mana Shield - [|cffffcc00Level 3|r],(|cffffcc00E|r) ,(|cffffcc00E|r) Activate Mana Shield - [|cffffcc00Level 4|r]
 
 [a1at]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Stone Gaze - [|cffffcc00Level 1|r],(|cffffcc00R|r) Stone Gaze - [|cffffcc00Level 2|r],(|cffffcc00R|r) Stone Gaze - [|cffffcc00Level 3|r]
 
 // 圣堂
 [a1ea]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Refraction - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Refraction - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Refraction - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Refraction - [|cffffcc00Level 4|r]
 
 [a0rv]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Meld - [|cffffcc00Level 1|r],(|cffffcc00W|r) Meld - [|cffffcc00Level 2|r],(|cffffcc00W|r) Meld - [|cffffcc00Level 3|r],(|cffffcc00W|r) Meld - [|cffffcc00Level 4|r]
 
 [a0rp]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Psionic Trap - [|cffffcc00Level 1|r],(|cffffcc00R|r) Psionic Trap - [|cffffcc00Level 2|r],(|cffffcc00R|r) Psionic Trap - [|cffffcc00Level 3|r]
 
 [a0rt]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Trap
 
 [a2xj]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Trap
 
 [a0rq]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Trap
 
 // 火猫
 [a2h3]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Searing Chains - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Searing Chains - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Searing Chains - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Searing Chains - [|cffffcc00Level 4|r]
 
 [a2h0]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Sleight of Fist - [|cffffcc00Level 1|r],(|cffffcc00W|r) Sleight of Fist - [|cffffcc00Level 2|r],(|cffffcc00W|r) Sleight of Fist - [|cffffcc00Level 3|r],(|cffffcc00W|r) Sleight of Fist - [|cffffcc00Level 4|r]
 
 [a2hs]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Flame Guard - [|cffffcc00Level 1|r],(|cffffcc00E|r) Flame Guard - [|cffffcc00Level 2|r],(|cffffcc00E|r) Flame Guard - [|cffffcc00Level 3|r],(|cffffcc00E|r) Flame Guard - [|cffffcc00Level 4|r]
 
 [a2jk]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Fire Remnant - [|cffffcc00Level 1|r],(|cffffcc00R|r) Fire Remnant - [|cffffcc00Level 2|r],(|cffffcc00R|r) Fire Remnant - [|cffffcc00Level 3|r],(|cffffcc00R|r) Fire Remnant - [|cffffcc00Level 4|r]
 
 [a2jr]
 Hotkey=R
+Researchhotkey=R
 
 [a2jp]
 Hotkey=R
+Researchhotkey=R
 
 [a2jq]
 Hotkey=R
+Researchhotkey=R
 
 [a2jo]
 Hotkey=R
+Researchhotkey=R
 
 [a2jl]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Fire Remnant - [|cffffcc00Level 1|r],(|cffffcc00D|r) Fire Remnant - [|cffffcc00Level 2|r],(|cffffcc00D|r) Fire Remnant - [|cffffcc00Level 3|r],(|cffffcc00D|r) Fire Remnant - [|cffffcc00Level 4|r]
 
 // 拍拍
 [a03y]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Earthshock - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Earthshock - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Earthshock - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Earthshock - [|cffffcc00Level 4|r]
 
 [a1p9]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Overpower - [|cffffcc00Level 1|r],(|cffffcc00W|r) Overpower - [|cffffcc00Level 2|r],(|cffffcc00W|r) Overpower - [|cffffcc00Level 3|r],(|cffffcc00W|r) Overpower - [|cffffcc00Level 4|r]
 
 [a0lc]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Enrage - [|cffffcc00Level 1|r],(|cffffcc00R|r) Enrage - [|cffffcc00Level 2|r],(|cffffcc00R|r) Enrage - [|cffffcc00Level 3|r]
 
 [a050]
 Hotkey=R
+Researchhotkey=R
 
 [a2u7]
 Hotkey=R
+Researchhotkey=R
 
 // VS
 [a02a]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Magic Missle - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Magic Missle - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Magic Missle - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Magic Missle - [|cffffcc00Level 4|r]
 
 [a17o]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Wave of Terror - [|cffffcc00Level 1|r],(|cffffcc00W|r) Wave of Terror - [|cffffcc00Level 2|r],(|cffffcc00W|r) Wave of Terror - [|cffffcc00Level 3|r],(|cffffcc00W|r) Wave of Terror - [|cffffcc00Level 4|r]
 
 [a0in]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Nether Swap - [|cffffcc00Level 1|r],(|cffffcc00R|r) Nether Swap - [|cffffcc00Level 2|r],(|cffffcc00R|r) Nether Swap - [|cffffcc00Level 3|r]
 
 [a1aw]
 Hotkey=R
+Researchhotkey=R
 
 // 小鱼
 [a1im]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Dark Pact - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Dark Pact - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Dark Pact - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Dark Pact - [|cffffcc00Level 4|r]
 
 [a1j7]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Pounce - [|cffffcc00Level 1|r],(|cffffcc00W|r) Pounce - [|cffffcc00Level 2|r],(|cffffcc00W|r) Pounce - [|cffffcc00Level 3|r],(|cffffcc00W|r) Pounce - [|cffffcc00Level 4|r]
 
 [a1in]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Shadow Dance - [|cffffcc00Level 1|r],(|cffffcc00R|r) Shadow Dance - [|cffffcc00Level 2|r],(|cffffcc00R|r) Shadow Dance - [|cffffcc00Level 3|r]
 
 // 血魔
 [a0ec]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Bloodrage - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Bloodrage - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Bloodrage - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Bloodrage - [|cffffcc00Level 4|r]
 
 [a311]
 Hotkey=Q
+Researchhotkey=Q
 
 [a2x9]
 Hotkey=W
+Researchhotkey=W
 
 [a0lh]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Rupture - [|cffffcc00Level 1|r],(|cffffcc00R|r) Rupture - [|cffffcc00Level 2|r],(|cffffcc00R|r) Rupture - [|cffffcc00Level 3|r]
 
 // 骨弓
 [a030]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Strafe - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Strafe - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Strafe - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Strafe - [|cffffcc00Level 4|r]
 
 [a2xw]
 Hotkey=W
+Researchhotkey=W
 
 [a025]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Wind Walk - [|cffffcc00Level 1|r],(|cffffcc00E|r) Wind Walk - [|cffffcc00Level 2|r],(|cffffcc00E|r) Wind Walk - [|cffffcc00Level 3|r],(|cffffcc00E|r) Wind Walk - [|cffffcc00Level 4|r]
 
 [a04q]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Death Pact - [|cffffcc00Level 1|r],(|cffffcc00R|r) Death Pact - [|cffffcc00Level 2|r],(|cffffcc00R|r) Death Pact - [|cffffcc00Level 3|r]
 
 // 蜘蛛
 [a0bh]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Spawn Spiderlings - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Spawn Spiderlings - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Spawn Spiderlings - [|cffffcc00Level 3|r]
 
 [a0bg]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Spin Web - [|cffffcc00Level 1|r],(|cffffcc00W|r) Spin Web - [|cffffcc00Level 2|r],(|cffffcc00W|r) Spin Web - [|cffffcc00Level 3|r],(|cffffcc00W|r) Spin Web - [|cffffcc00Level 4|r]
 
 [a2zs]
 Hotkey=W
+Researchhotkey=W
 
 [a2zt]
 Hotkey=W
+Researchhotkey=W
 
 [a2zu]
 Hotkey=W
+Researchhotkey=W
 
 [a2zv]
 Hotkey=W
+Researchhotkey=W
 
 [a2zw]
 Hotkey=W
+Researchhotkey=W
 
 [a2zx]
 Hotkey=W
+Researchhotkey=W
 
 [a0wq]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Insatiable Hunger - [|cffffcc00Level 1|r],(|cffffcc00R|r) Insatiable Hunger - [|cffffcc00Level 2|r],(|cffffcc00R|r) Insatiable Hunger - [|cffffcc00Level 3|r]
 
 [a002]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Spawn Spiderlite
 
 // 小强
 [a0x7]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Impale - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Impale - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Impale - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Impale - [|cffffcc00Level 4|r]
 
 [a1h5]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Mana Burn - [|cffffcc00Level 1|r],(|cffffcc00W|r) Mana Burn - [|cffffcc00Level 2|r],(|cffffcc00W|r) Mana Burn - [|cffffcc00Level 3|r],(|cffffcc00W|r) Mana Burn - [|cffffcc00Level 4|r]
 
 [a2ko]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Spiked Carapace - [|cffffcc00Level 1|r],(|cffffcc00E|r) Spiked Carapace - [|cffffcc00Level 2|r],(|cffffcc00E|r) Spiked Carapace - [|cffffcc00Level 3|r],(|cffffcc00E|r) Spiked Carapace - [|cffffcc00Level 4|r]
 
 [a09u]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Vendetta - [|cffffcc00Level 1|r],(|cffffcc00R|r) Vendetta - [|cffffcc00Level 2|r],(|cffffcc00R|r) Vendetta - [|cffffcc00Level 3|r]
 
 // 蚂蚁
 [a1qw]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) The Swarm - [|cffffcc00Level 1|r],(|cffffcc00Q|r) The Swarm - [|cffffcc00Level 2|r],(|cffffcc00Q|r) The Swarm - [|cffffcc00Level 3|r],(|cffffcc00Q|r) The Swarm - [|cffffcc00Level 4|r]
 
 [a0ca]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Shukuchi - [|cffffcc00Level 1|r],(|cffffcc00W|r) Shukuchi - [|cffffcc00Level 2|r],(|cffffcc00W|r) Shukuchi - [|cffffcc00Level 3|r],(|cffffcc00W|r) Shukuchi - [|cffffcc00Level 4|r]
 
 [a0ct]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Time Lapse - [|cffffcc00Level 1|r],(|cffffcc00R|r) Time Lapse - [|cffffcc00Level 2|r],(|cffffcc00R|r) Time Lapse - [|cffffcc00Level 3|r]
 
 [a2ux]
 Hotkey=R
+Researchhotkey=R
 
 // 幻刺
 [a0ym]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Stifling Dagger - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Stifling Dagger - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Stifling Dagger - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Stifling Dagger - [|cffffcc00Level 4|r]
 
 [a0pl]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Blink Strike - [|cffffcc00Level 1|r],(|cffffcc00W|r) Blink Strike - [|cffffcc00Level 2|r],(|cffffcc00W|r) Blink Strike - [|cffffcc00Level 3|r],(|cffffcc00W|r) Blink Strike - [|cffffcc00Level 4|r]
 
 // 影魔
 [a0ey]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Shadowraze - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Shadowraze - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Shadowraze - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Shadowraze - [|cffffcc00Level 4|r]
 
 [a0fh]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Shadowraze - [|cffffcc00Level 1|r],(|cffffcc00W|r) Shadowraze - [|cffffcc00Level 2|r],(|cffffcc00W|r) Shadowraze - [|cffffcc00Level 3|r],(|cffffcc00W|r) Shadowraze - [|cffffcc00Level 4|r]
 
 [a0f0]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Shadowraze - [|cffffcc00Level 1|r],(|cffffcc00E|r) Shadowraze - [|cffffcc00Level 2|r],(|cffffcc00E|r) Shadowraze - [|cffffcc00Level 3|r],(|cffffcc00E|r) Shadowraze - [|cffffcc00Level 4|r]
 
 [a29j]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Requiem of Souls - [|cffffcc00Level 1|r],(|cffffcc00R|r) Requiem of Souls - [|cffffcc00Level 2|r],(|cffffcc00R|r) Requiem of Souls - [|cffffcc00Level 3|r]
 
 // TB
 [a2kz]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Reflection - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Reflection - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Reflection - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Reflection - [|cffffcc00Level 4|r]
 
 [a0h4]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Conjure Image - [|cffffcc00Level 1|r],(|cffffcc00W|r) Conjure Image - [|cffffcc00Level 2|r],(|cffffcc00W|r) Conjure Image - [|cffffcc00Level 3|r],(|cffffcc00W|r) Conjure Image - [|cffffcc00Level 4|r]
 
 [a1ri]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Metamorphosis - [|cffffcc00Level 1|r],(|cffffcc00E|r) Metamorphosis - [|cffffcc00Level 2|r],(|cffffcc00E|r) Metamorphosis - [|cffffcc00Level 3|r],(|cffffcc00E|r) Metamorphosis - [|cffffcc00Level 4|r]
 
 [a07q]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Sunder - [|cffffcc00Level 1|r],(|cffffcc00R|r) Sunder - [|cffffcc00Level 2|r],(|cffffcc00R|r) Sunder - [|cffffcc00Level 3|r]
 
 // 幽鬼
 [a0hw]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Spectral Dagger - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Spectral Dagger - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Spectral Dagger - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Spectral Dagger - [|cffffcc00Level 4|r]
 
 [a0h9]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Haunt - [|cffffcc00Level 1|r],(|cffffcc00R|r) Haunt - [|cffffcc00Level 2|r],(|cffffcc00R|r) Haunt - [|cffffcc00Level 3|r]
 
 [a0ha]
 Hotkey=D
+Researchhotkey=D
 Tip=(|cffffcc00D|r) Reality - [|cffffcc00Level 1|r],(|cffffcc00D|r) Reality - [|cffffcc00Level 2|r],(|cffffcc00D|r) Reality - [|cffffcc00Level 3|r]
 
 // 剧毒
 [a173]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Venomous Gale - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Venomous Gale - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Venomous Gale - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Venomous Gale - [|cffffcc00Level 4|r]
 
 [a0ms]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Plague Ward - [|cffffcc00Level 1|r],(|cffffcc00E|r) Plague Ward - [|cffffcc00Level 2|r],(|cffffcc00E|r) Plague Ward - [|cffffcc00Level 3|r],(|cffffcc00E|r) Plague Ward - [|cffffcc00Level 4|r]
 
 [a013]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Poison Nova - [|cffffcc00Level 1|r],(|cffffcc00R|r) Poison Nova - [|cffffcc00Level 2|r],(|cffffcc00R|r) Poison Nova - [|cffffcc00Level 3|r]
 
 [a0a6]
 Hotkey=R
+Researchhotkey=R
 
 // 毒龙
 [a09v]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Poison Attack - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Poison Attack - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Poison Attack - [|cffffcc00Level 3|r]
 
 [a080]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Viper Strike - [|cffffcc00Level 1|r],(|cffffcc00R|r) Viper Strike - [|cffffcc00Level 2|r],(|cffffcc00R|r) Viper Strike - [|cffffcc00Level 3|r]
 
 [a1uz]
 Hotkey=R
+Researchhotkey=R
 
 // 电狗
 [a2m1]
 Hotkey=Q
+Researchhotkey=Q
 Tip=(|cffffcc00Q|r) Flux - [|cffffcc00Level 1|r],(|cffffcc00Q|r) Flux - [|cffffcc00Level 2|r],(|cffffcc00Q|r) Flux - [|cffffcc00Level 3|r],(|cffffcc00Q|r) Flux - [|cffffcc00Level 4|r]
 
 [a2lm]
 Hotkey=W
+Researchhotkey=W
 Tip=(|cffffcc00W|r) Magnetic Field - [|cffffcc00Level 1|r],(|cffffcc00W|r) Magnetic Field - [|cffffcc00Level 2|r],(|cffffcc00W|r) Magnetic Field - [|cffffcc00Level 3|r],(|cffffcc00W|r) Magnetic Field - [|cffffcc00Level 4|r]
 
 [a2ll]
 Hotkey=E
+Researchhotkey=E
 Tip=(|cffffcc00E|r) Spark Wraith - [|cffffcc00Level 1|r],(|cffffcc00E|r) Spark Wraith - [|cffffcc00Level 2|r],(|cffffcc00E|r) Spark Wraith - [|cffffcc00Level 3|r],(|cffffcc00E|r) Spark Wraith - [|cffffcc00Level 4|r]
 
 [a2m0]
 Hotkey=R
+Researchhotkey=R
 Tip=(|cffffcc00R|r) Tempest Double - [|cffffcc00Level 1|r],(|cffffcc00R|r) Tempest Double - [|cffffcc00Level 2|r],(|cffffcc00R|r) Tempest Double - [|cffffcc00Level 3|r]
 
 // 土猫
 [a2qm]
 Hotkey=Q
+Researchhotkey=Q
 
 [a2tj]
 Hotkey=W
+Researchhotkey=W
 
 [a2qi]
 Hotkey=E
+Researchhotkey=E
 
 [a2ti]
 Hotkey=R
+Researchhotkey=R
 
 [a2th]
 Hotkey=D
+Researchhotkey=D
 
 [a2v6]
 Hotkey=Q
+Researchhotkey=Q
 
 [a2v4]
 Hotkey=W
+Researchhotkey=W
 
 [a2v5]
 Hotkey=E
+Researchhotkey=E
 
 [a2v7]
 Hotkey=R
+Researchhotkey=R
 
 [a2v8]
 Hotkey=D
+Researchhotkey=D
 
 [a2vf]
 Hotkey=D
+Researchhotkey=D
 
 [a2vg]
 Hotkey=D
+Researchhotkey=D
 
 [a2vh]
 Hotkey=D
+Researchhotkey=D
 
 [a2vi]
 Hotkey=D
+Researchhotkey=D
 
 [a2vj]
 Hotkey=D
+Researchhotkey=D
 
 [a2vk]
 Hotkey=D
+Researchhotkey=D
 
 [a2uu]
 Hotkey=Q
+Researchhotkey=Q
 
 [a31g]
 Hotkey=D
+Researchhotkey=D
 
 [a31h]
 Hotkey=D
+Researchhotkey=D
 
 [a31i]
 Hotkey=D
+Researchhotkey=D
 
 [a31j]
 Hotkey=D
+Researchhotkey=D
 
 [a31k]
 Hotkey=D
+Researchhotkey=D
 
 [a31l]
 Hotkey=D
+Researchhotkey=D
 
 [a2s9]
 Hotkey=F
+Researchhotkey=F
 
 // 神谕者
 [a2qt]
 Hotkey=Q
+Researchhotkey=Q
 
 [a2t5]
 Hotkey=W
+Researchhotkey=W
 
 [a2sg]
 Hotkey=E
+Researchhotkey=E
 
 [a2tf]
 Hotkey=R
+Researchhotkey=R
 
 [a2v1]
 Hotkey=Q
+Researchhotkey=Q
 
 [a2v2]
 Hotkey=W
+Researchhotkey=W
 
 [a2v3]
 Hotkey=E
+Researchhotkey=E
 
 [a2xp]
 Hotkey=E
+Researchhotkey=E
 
 [a2v0]
 Hotkey=R
+Researchhotkey=R
 
